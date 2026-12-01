@@ -295,17 +295,17 @@ importers:
         specifier: 4.0.126
         version: 4.0.126(zod@4.6.7)
       '@atom.io/devtools':
-        specifier: 0.2.1
-        version: 0.2.1(@atom.io/react@0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        specifier: 0.2.3
+        version: 0.2.3(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       '@atom.io/react':
-        specifier: 0.2.1
-        version: 0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1)
+        specifier: 0.3.0
+        version: 0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1)
       '@atom.io/realtime':
-        specifier: 0.1.3
-        version: 0.1.3(@atom.io/react@0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@testing-library/react@16.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(happy-dom@20.14.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@10.2.2))(socket.io@4.8.4(supports-color@10.2.2))
+        specifier: 0.2.0
+        version: 0.2.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@testing-library/react@16.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(happy-dom@20.14.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@10.2.2))(socket.io@4.8.4(supports-color@10.2.2))
       '@atom.io/spa':
-        specifier: 0.0.12
-        version: 0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
+        specifier: 0.0.14
+        version: 0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
       '@floating-ui/react':
         specifier: 0.27.20
         version: 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -337,8 +337,8 @@ importers:
         specifier: 2.2.10
         version: 2.2.10
       atom.io:
-        specifier: 0.54.16
-        version: 0.54.16(happy-dom@20.14.0)
+        specifier: 0.54.19
+        version: 0.54.19(happy-dom@20.14.0)
       cron:
         specifier: 4.4.2
         version: 4.4.2
@@ -492,8 +492,8 @@ importers:
   packages/flightdeck:
     dependencies:
       '@atom.io/realtime':
-        specifier: 0.1.3
-        version: 0.1.3(@atom.io/react@0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@testing-library/react@16.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(happy-dom@20.14.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@10.2.2))(socket.io@4.8.4(supports-color@10.2.2))
+        specifier: 0.2.0
+        version: 0.2.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@testing-library/react@16.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(happy-dom@20.14.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@10.2.2))(socket.io@4.8.4(supports-color@10.2.2))
       '@t3-oss/env-core':
         specifier: 0.13.11
         version: 0.13.11(arktype@2.2.10)(typescript@7.0.2)(zod@4.6.7)
@@ -501,8 +501,8 @@ importers:
         specifier: 2.2.10
         version: 2.2.10
       atom.io:
-        specifier: 0.54.16
-        version: 0.54.16(happy-dom@20.14.0)
+        specifier: 0.54.19
+        version: 0.54.19(happy-dom@20.14.0)
       comline:
         specifier: workspace:*
         version: link:../comline
@@ -605,8 +605,8 @@ importers:
   packages/rel8:
     dependencies:
       atom.io:
-        specifier: 0.54.16
-        version: 0.54.16(happy-dom@20.14.0)
+        specifier: 0.54.19
+        version: 0.54.19(happy-dom@20.14.0)
     devDependencies:
       eslint:
         specifier: 10.16.0
@@ -755,8 +755,8 @@ importers:
         specifier: 26.6.11
         version: 26.6.11
       atom.io:
-        specifier: 0.54.16
-        version: 0.54.16(happy-dom@20.14.0)
+        specifier: 0.54.19
+        version: 0.54.19(happy-dom@20.14.0)
       eslint:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
@@ -765,7 +765,7 @@ importers:
         version: 0.3.1(arktype@2.2.10)(supports-color@10.2.2)(zod@4.6.7)
       openai:
         specifier: 7.65.0
-        version: 7.65.0(undici@6.28.1)(ws@8.23.0)(zod@4.6.7)
+        version: 7.65.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7)
       tonnage:
         specifier: 0.5.2
         version: 0.5.2(galley.md@0.3.1(arktype@2.2.10)(supports-color@10.2.2)(zod@4.6.7))
@@ -841,11 +841,11 @@ packages:
   '@astrojs/compiler@4.0.0':
     resolution: {integrity: sha512-eouss7G8ygdZqHuke033VMcVw5HTZUu+PXd/h06DGDUg/jt5btPYPqh66ENWw/mU78rBrf/oeC4oqoBwMtDMNA==}
 
-  '@atom.io/devtools@0.2.1':
-    resolution: {integrity: sha512-uIDm3LCNeKQYVOC7JOS5is8A0T9UvpG3L+4+5uz3q5xVrhirbeh0HTYIQPWUl3bFIh98zvvI2GFMEO6ssjJ8Rg==}
+  '@atom.io/devtools@0.2.3':
+    resolution: {integrity: sha512-Y8NAz8x8O5GUBz1rNKxRl7XyI+DfhNSWHr/He0b9hX7yI8C/K8RH76FOPqElJpMk4owg/eSfsSLZMZzDzAqdQw==}
     hasBin: true
     peerDependencies:
-      '@atom.io/react': ^0.2.1
+      '@atom.io/react': ^0.2.1 || ^0.3.0
       '@atom.io/spa': '>=0.0.10 <0.1.0'
       '@types/react': ^18.0.0 || ^19.0.0
       atom.io: ^0.54.14
@@ -865,8 +865,8 @@ packages:
       eslint: ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@atom.io/react@0.2.1':
-    resolution: {integrity: sha512-uP2gBHNEdFbYBUjtG9wf2rl76bn+hnzne5P/jJt38sG8OpsOnuZ74035Dm+cz2OxFmiVxvX1D/zA3rNCuw8Alw==}
+  '@atom.io/react@0.3.0':
+    resolution: {integrity: sha512-Myp5SMawuKNkWRxWguefKDRV43D6EaU53GuW9q/qqPhUP4QQM39HhYtxMEiVXfX2LMtTN2H+YQGdfTIqSilfWQ==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
       atom.io: ^0.53.3 || ^0.54.0
@@ -875,10 +875,10 @@ packages:
       '@types/react':
         optional: true
 
-  '@atom.io/realtime@0.1.3':
-    resolution: {integrity: sha512-9lbSYyq4AWy07+I7C2GpbYsSdaY1o1tvIdmZYojqx0/yvxOGualcc2oKEIKN/NPfvaWppIGZ7vWvV5raF7fDxg==}
+  '@atom.io/realtime@0.2.0':
+    resolution: {integrity: sha512-SbwDjMrzEyy/JGoPoth4L6XQ8oVOT4/1HAiUXPLzP2fY4w73PDvbqDEHAbq1bOHV62PyrB9A/Cw/3qPfd61fZQ==}
     peerDependencies:
-      '@atom.io/react': ^0.2.0
+      '@atom.io/react': ^0.3.0
       '@atom.io/spa': '>=0.0.12 <0.1.0'
       '@lexical/react': '>=0.49.0'
       '@lexical/selection': '>=0.49.0'
@@ -917,8 +917,8 @@ packages:
       socket.io-client:
         optional: true
 
-  '@atom.io/spa@0.0.12':
-    resolution: {integrity: sha512-SlJGTYNhqv40DwEshMsp4F6RfhMNjUfv25GO5dZ4IUIBWvV7awLk50JaUnYw9JzxAPLmWOu0Qs//VKXnAHKU6A==}
+  '@atom.io/spa@0.0.14':
+    resolution: {integrity: sha512-+Mt0bzdIraOIma/Do5ZDU79j+P7IorEhSZ4+N8dJzg9SeWHlMqauGOWa+fRXPoUZONyO46RYbZPMTIIzSne04g==}
     peerDependencies:
       '@floating-ui/dom': ^1.8.0
       '@types/three': ^0.187.0
@@ -2278,22 +2278,10 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@oxc-parser/binding-android-arm-eabi@0.159.0':
-    resolution: {integrity: sha512-9/yHxYVeyVzS3CEilO17axbtudUEmySuCL5x4nRz63nld21u4sdxXNhAOLeLCw/c8puAu9RmMb1+FWpq6jJYeQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm]
-    os: [android]
-
   '@oxc-parser/binding-android-arm-eabi@0.160.0':
     resolution: {integrity: sha512-IGhHufQ5uRhivrpzCcUJ92Mj4kYyFVhghaWk9hgZP/b+7WxdzdhFqBbH+PwEcfssDdIW10YHXcFvWib3kMX4Zg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
-    os: [android]
-
-  '@oxc-parser/binding-android-arm64@0.159.0':
-    resolution: {integrity: sha512-w9/NlA/feGMweV8DD1yzNwRAgusdGawCxqK+p3bVhDhXDeg8ahIeJxK/iVTOSA8s4dcnRS8hZYumznAFiKMf5Q==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
     os: [android]
 
   '@oxc-parser/binding-android-arm64@0.160.0':
@@ -2302,22 +2290,10 @@ packages:
     cpu: [arm64]
     os: [android]
 
-  '@oxc-parser/binding-darwin-arm64@0.159.0':
-    resolution: {integrity: sha512-ybQsbjJR9K/vpmUFfpp8mz7gUPVUZRgI4Oci+g0QwKZAh0m5fSzayXvGrrBIIEQwYPa+Q83kvFUluc0RlNZxTg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [darwin]
-
   '@oxc-parser/binding-darwin-arm64@0.160.0':
     resolution: {integrity: sha512-W5ULJkX2YAZAi6h2gkWCZCq1Ws5ZTIejBXjQP3tdf/UOeJaNQes4Vo5659/szYrFoBTef+WWcOU4HaY3TT4OYQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
-    os: [darwin]
-
-  '@oxc-parser/binding-darwin-x64@0.159.0':
-    resolution: {integrity: sha512-J2wQ6NVZGRgnIaw1CHotZPwIqFtLb3Bm/rh5Bsa45/kaeRqYN21IiaSY0CM7HPd49tt5lWkLEgLzWF1RcGY/nw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
     os: [darwin]
 
   '@oxc-parser/binding-darwin-x64@0.160.0':
@@ -2326,32 +2302,14 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@oxc-parser/binding-freebsd-x64@0.159.0':
-    resolution: {integrity: sha512-2m2Ei566aZdgHw1lpdEsYFJyvfTfMfYqZa7FqYSdLAsatNI4uj1G7dt9TuRKzSC8sd870MvIK2j/jBqHwYRo+g==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [freebsd]
-
   '@oxc-parser/binding-freebsd-x64@0.160.0':
     resolution: {integrity: sha512-P1Ay7bTnFJarHefoBOOrzZ8ynRluk0w92p/+PwkAYgg38Fh5Z2eQN2slzYqODyNQRDd2YrdecLV038V6KmqfXw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [freebsd]
 
-  '@oxc-parser/binding-linux-arm-gnueabihf@0.159.0':
-    resolution: {integrity: sha512-E2MRPHA/CKm81FU6wOoFbuGt7AoEdQYOjTiUgpNp5UgSFTX8Na5iR986TiG4GXxMaxHiXBMqRF2UXSqrVmUzrQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm]
-    os: [linux]
-
   '@oxc-parser/binding-linux-arm-gnueabihf@0.160.0':
     resolution: {integrity: sha512-jw16rzFMeyaGRTVoHTiKAe5qHa6T5v54GX0TGoAvbEskN+hQcK0pZQ+pi5n3yGZ7b1+vTF2eBuqQP98mgcd6XA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm]
-    os: [linux]
-
-  '@oxc-parser/binding-linux-arm-musleabihf@0.159.0':
-    resolution: {integrity: sha512-BMJjs3iDvWef8t/FoBdhF7RpyNTk5Zm/6BveT+6JNsl2FK6jy4zG71T8rfJbYEyP9TRJ7jnm8Glb0O6VeJXIrA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
@@ -2362,26 +2320,12 @@ packages:
     cpu: [arm]
     os: [linux]
 
-  '@oxc-parser/binding-linux-arm64-gnu@0.159.0':
-    resolution: {integrity: sha512-O+kPugGeoMKraX3ItOs0U0d6DvWVcgVf9jA6YaGmEnngJIBdcIU/DFmNlLJwRD+ZuiDl+nAM+C6JZ+cOXGN9wA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-
   '@oxc-parser/binding-linux-arm64-gnu@0.160.0':
     resolution: {integrity: sha512-YKVHxONDpWXTPfilLv2MKvaI7VbYnKHARr5wJ3KKKGk0OkauDc0tVFyZlKFwIy9+br46fh8AjTVCnz6+9gKxVA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
-
-  '@oxc-parser/binding-linux-arm64-musl@0.159.0':
-    resolution: {integrity: sha512-7rRQZZZjdr49S7Y550sM2KWTQtLyhz74+l6A8dUgHq0rxqJWt1GHJnZPIVSc5G6dwtPcx39ZUYf8CXmaxIQu3g==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
 
   '@oxc-parser/binding-linux-arm64-musl@0.160.0':
     resolution: {integrity: sha512-uiVA0AemCVB3+oZ3JmjQCSEqiGIgl+o3+bLqORIfviJbyYlVUChoRh6cVbyyDG6zm4fW0RtQIdKq3fVYuNTA3Q==}
@@ -2390,24 +2334,10 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-linux-ppc64-gnu@0.159.0':
-    resolution: {integrity: sha512-5PXsuw1HeAPrGHFkoAuWtqKh6spW7s5u/OKORhlr2KMqrROAj3azYg0MfsjWbcSr5VBqnS2sp7aNz88MoEhSQw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [ppc64]
-    os: [linux]
-    libc: [glibc]
-
   '@oxc-parser/binding-linux-ppc64-gnu@0.160.0':
     resolution: {integrity: sha512-h/tr4lWGdRXs4rUktl84Z0CprQhdDlxN4D82/cCcoKr0Kb4TEIJriXZVqHPznp12/uBWcV+BiihUBPbeyZm1KQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
-    os: [linux]
-    libc: [glibc]
-
-  '@oxc-parser/binding-linux-riscv64-gnu@0.159.0':
-    resolution: {integrity: sha512-dd8F9Fv+gYN4S2O53vn+JtMrjZLyiwzdzH6u8iC2zrloDtRBLgJRXWWAZ03gCIoEtAmynoIDCl3HvSZD0sSp6Q==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
@@ -2418,13 +2348,6 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-riscv64-musl@0.159.0':
-    resolution: {integrity: sha512-JHie9br++hDW7Y5z7Z3HgyUp+ToYzZLQ6r0XY1fdIAoKBDuknKdZh7uR1yxMflv3NzIRwCZk6j0vKiSAYnIuOA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [riscv64]
-    os: [linux]
-    libc: [musl]
-
   '@oxc-parser/binding-linux-riscv64-musl@0.160.0':
     resolution: {integrity: sha512-1uI9RghjO7/JQzkL9M/EDnG0Egy5z4v3k5TCUbPESZVUawHEmC52MMnCLe7f2CjMtiLjsm879CnO2HkRtsECNA==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -2432,24 +2355,10 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-linux-s390x-gnu@0.159.0':
-    resolution: {integrity: sha512-BMvYKECH7wCb70/2xHF8R94jjIX8zG4n58fLkN9wdjTI079x7FOGPd+Gp5dfQ8ouv2pZJZ5p9wA1Kbm0BYMVYw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [s390x]
-    os: [linux]
-    libc: [glibc]
-
   '@oxc-parser/binding-linux-s390x-gnu@0.160.0':
     resolution: {integrity: sha512-1gaVKLXjT+UML8w8ypK93KUJurvUUmegqgQ/7qijDNpGCuogmTOIu0KgsYqL2hH//amY3AtfQhTTMlw9l363wA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
-    os: [linux]
-    libc: [glibc]
-
-  '@oxc-parser/binding-linux-x64-gnu@0.159.0':
-    resolution: {integrity: sha512-dH2vcVJi2sqSd2S51WB/LXyoJKho+TL7UoCDOuMZ+0mggFF9Gf4fjspo89hZnT/KrINBJg3UsGlfogHGHUmQNA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
     os: [linux]
     libc: [glibc]
 
@@ -2460,13 +2369,6 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-x64-musl@0.159.0':
-    resolution: {integrity: sha512-QTuiVVnxBfelO1dokkRh5scfEkodbvpeiXfgnb7N3196/FIiCwVt44UXwnuU3RI2QjdeLQgr7CfN0SJ0UdvfGg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
-
   '@oxc-parser/binding-linux-x64-musl@0.160.0':
     resolution: {integrity: sha512-NOT9x+x27Aitn+z6PggidaeHiKOpbglRXwzcHg+3VqbMT7nv/C3fnXKeVESy4o0u3Yb3mEocwPrtzlT5O53JSA==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -2474,23 +2376,11 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-openharmony-arm64@0.159.0':
-    resolution: {integrity: sha512-lropr2CN3zGJ46uEY0AXviiXip6jRo3p7Hr6AqGFZx34EU9j58kWFHM3boqjjbrQkiPRBH/ZsTHolAf6ZehYmw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [openharmony]
-
   '@oxc-parser/binding-openharmony-arm64@0.160.0':
     resolution: {integrity: sha512-kXFdUqEkbB1E66dfqu7sk65w0CaDVp+uPeJ4eOacxBuVgKk/poy+b8/XpFfV443UNB8LUUvzgTzyWLxDQte2Dw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
-
-  '@oxc-parser/binding-win32-arm64-msvc@0.159.0':
-    resolution: {integrity: sha512-8Mpnrt5JMCz4YJZsliH2L4LivJ1Go8Z9VEFbjqIHmp7yUO9XMwqqvcetl+uqcBbj9+vTXDLw8GPWhiVLv670fA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [win32]
 
   '@oxc-parser/binding-win32-arm64-msvc@0.160.0':
     resolution: {integrity: sha512-tzYHz6BOwmKCY2c8txeV06CkMzwEVQhFwug8OR75q2UVRMfksf9yD5UBjAeauPEiFhzNogg1RRyk8UZ0bjMXvg==}
@@ -2498,22 +2388,10 @@ packages:
     cpu: [arm64]
     os: [win32]
 
-  '@oxc-parser/binding-win32-ia32-msvc@0.159.0':
-    resolution: {integrity: sha512-Rzwjdp1yCMXmBvf3/L6wMg2JnkRF7lLacSHvq7NwKMYD6gNwsdwnQrotnY3CCDyng7C2b0GKA9TtrN321LoU4w==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [ia32]
-    os: [win32]
-
   '@oxc-parser/binding-win32-ia32-msvc@0.160.0':
     resolution: {integrity: sha512-vyYZ4gcWUPuPANDj66eBnZ7+CFzUU0pzX28a5armxejWxM7onM3awHkM4PB/al8eEZ3MH8l0AprX/1jXrfGh7Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ia32]
-    os: [win32]
-
-  '@oxc-parser/binding-win32-x64-msvc@0.159.0':
-    resolution: {integrity: sha512-cZIw4RN4DvSdFONNCbR3PR7vvfviFnlbU6pflZFXH9ll/fuaPkgcXrQq3DLISmDnZ3E3Vly9zHmIdJgjsD+W0w==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
     os: [win32]
 
   '@oxc-parser/binding-win32-x64-msvc@0.160.0':
@@ -2524,9 +2402,6 @@ packages:
 
   '@oxc-project/types@0.155.0':
     resolution: {integrity: sha512-SeE8JPwW1xs1tHeNycjUtUBdhorRa8o4jlvjwk49R7/Z291i+4DQa7JJIgOm/TaYQZx+QrPQbVJ/9c8dMIZN8Q==}
-
-  '@oxc-project/types@0.159.0':
-    resolution: {integrity: sha512-QWjWhxheluOJ82kDHNyps00UvRpQCtI34B5A/SzpgQycUD/79FuvT4I0aQIfE/bdPwKmX4QPftnywFBH6FxJhQ==}
 
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
@@ -4039,6 +3914,14 @@ packages:
 
   atom.io@0.54.16:
     resolution: {integrity: sha512-VQziRSoDIRQYpTNP9MOh1QRUrvF8V/55pFVTA8+Fa+UKX2fYRL/W//NPXbBZFAGwpvjaDnHxKXTH669r9QW40A==}
+    peerDependencies:
+      happy-dom: '>=17.4.4'
+    peerDependenciesMeta:
+      happy-dom:
+        optional: true
+
+  atom.io@0.54.19:
+    resolution: {integrity: sha512-z7ERp8Sph4wz2Em54o1h0IHEAv6gDFgZReXadx20Dljr1+85Ke2O8yjK6hj8GEqrTYCmhvBSLYEZ2PXPlhSjaQ==}
     peerDependencies:
       happy-dom: '>=17.4.4'
     peerDependenciesMeta:
@@ -5747,10 +5630,6 @@ packages:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
     engines: {node: '>= 0.8.0'}
 
-  oxc-parser@0.159.0:
-    resolution: {integrity: sha512-Z1OaHU1EeTtobDHlYOAijfCTZr13PpWs/ZvwbJHaz5zOHfV6fLSmYZwB6klE8cggz51syi8HmLikHju0orJr4g==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
   oxc-parser@0.160.0:
     resolution: {integrity: sha512-IIc9PydmdnTcH1hucWCHfTUbAuHWPDEs8+WlmW7td3jJnaYrbzvPQgcc99FEJc0gURrVU8EskpAr2VMyJ8VbzA==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -6752,8 +6631,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -6950,18 +6829,18 @@ snapshots:
 
   '@astrojs/compiler@4.0.0': {}
 
-  '@atom.io/devtools@0.2.1(@atom.io/react@0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@atom.io/devtools@0.2.3(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
-      '@atom.io/spa': 0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
+      '@atom.io/spa': 0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
       arktype: 2.2.10
-      atom.io: 0.54.16(happy-dom@20.14.0)
+      atom.io: 0.54.19(happy-dom@20.14.0)
       comline: 0.9.3(arktype@2.2.10)(zod@4.6.7)
       devalue: 6.0.4
       motion: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three: 0.187.0
-      ws: 8.23.0
+      ws: 8.23.1
     optionalDependencies:
-      '@atom.io/react': 0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1)
+      '@atom.io/react': 0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1)
       '@types/react': 19.3.3
       react: 19.3.1
     transitivePeerDependencies:
@@ -6981,19 +6860,19 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@atom.io/react@0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1)':
+  '@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1)':
     dependencies:
-      atom.io: 0.54.16(happy-dom@20.14.0)
+      atom.io: 0.54.19(happy-dom@20.14.0)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@atom.io/realtime@0.1.3(@atom.io/react@0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@testing-library/react@16.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(happy-dom@20.14.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@10.2.2))(socket.io@4.8.4(supports-color@10.2.2))':
+  '@atom.io/realtime@0.2.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1))(@atom.io/spa@0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@testing-library/react@16.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(happy-dom@20.14.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@10.2.2))(socket.io@4.8.4(supports-color@10.2.2))':
     dependencies:
-      atom.io: 0.54.16(happy-dom@20.14.0)
+      atom.io: 0.54.19(happy-dom@20.14.0)
     optionalDependencies:
-      '@atom.io/react': 0.2.1(@types/react@19.3.3)(atom.io@0.54.16(happy-dom@20.14.0))(react@19.3.1)
-      '@atom.io/spa': 0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
+      '@atom.io/react': 0.3.0(@types/react@19.3.3)(atom.io@0.54.19(happy-dom@20.14.0))(react@19.3.1)
+      '@atom.io/spa': 0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
       '@testing-library/react': 16.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/react': 19.3.3
       happy-dom: 20.14.0
@@ -7002,13 +6881,13 @@ snapshots:
       socket.io: 4.8.4(supports-color@10.2.2)
       socket.io-client: 4.8.4(supports-color@10.2.2)
 
-  '@atom.io/spa@0.0.12(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.16(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))':
+  '@atom.io/spa@0.0.14(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.19(happy-dom@20.14.0))(motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/remapping': 2.3.5
-      atom.io: 0.54.16(happy-dom@20.14.0)
+      atom.io: 0.54.19(happy-dom@20.14.0)
       html-entities: 2.6.0
       magic-string: 1.4.5
-      oxc-parser: 0.159.0
+      oxc-parser: 0.160.0
     optionalDependencies:
       '@floating-ui/dom': 1.8.0
       '@types/three': 0.187.0
@@ -8089,123 +7968,64 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.1
 
-  '@oxc-parser/binding-android-arm-eabi@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-android-arm-eabi@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-android-arm64@0.159.0':
     optional: true
 
   '@oxc-parser/binding-android-arm64@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-darwin-arm64@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-darwin-arm64@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-darwin-x64@0.159.0':
     optional: true
 
   '@oxc-parser/binding-darwin-x64@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-freebsd-x64@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-freebsd-x64@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-linux-arm-gnueabihf@0.159.0':
     optional: true
 
   '@oxc-parser/binding-linux-arm-gnueabihf@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm-musleabihf@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-linux-arm-musleabihf@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-linux-arm64-gnu@0.159.0':
     optional: true
 
   '@oxc-parser/binding-linux-arm64-gnu@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm64-musl@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-linux-arm64-musl@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-linux-ppc64-gnu@0.159.0':
     optional: true
 
   '@oxc-parser/binding-linux-ppc64-gnu@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-linux-riscv64-gnu@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-linux-riscv64-gnu@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-linux-riscv64-musl@0.159.0':
     optional: true
 
   '@oxc-parser/binding-linux-riscv64-musl@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-linux-s390x-gnu@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-linux-s390x-gnu@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-linux-x64-gnu@0.159.0':
     optional: true
 
   '@oxc-parser/binding-linux-x64-gnu@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-linux-x64-musl@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-linux-x64-musl@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-openharmony-arm64@0.159.0':
     optional: true
 
   '@oxc-parser/binding-openharmony-arm64@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-win32-arm64-msvc@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-win32-arm64-msvc@0.160.0':
     optional: true
 
-  '@oxc-parser/binding-win32-ia32-msvc@0.159.0':
-    optional: true
-
   '@oxc-parser/binding-win32-ia32-msvc@0.160.0':
-    optional: true
-
-  '@oxc-parser/binding-win32-x64-msvc@0.159.0':
     optional: true
 
   '@oxc-parser/binding-win32-x64-msvc@0.160.0':
     optional: true
 
   '@oxc-project/types@0.155.0': {}
-
-  '@oxc-project/types@0.159.0': {}
 
   '@oxc-project/types@0.160.0': {}
 
@@ -9393,6 +9213,10 @@ snapshots:
     optionalDependencies:
       happy-dom: 20.14.0
 
+  atom.io@0.54.19(happy-dom@20.14.0):
+    optionalDependencies:
+      happy-dom: 20.14.0
+
   atomically@2.1.1:
     dependencies:
       stubborn-fs: 2.0.0
@@ -10344,7 +10168,7 @@ snapshots:
       buffer-image-size: 0.6.4
       entities: 7.0.1
       whatwg-mimetype: 3.0.0
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -11480,10 +11304,10 @@ snapshots:
       is-inside-container: 1.0.0
       wsl-utils: 0.1.0
 
-  openai@7.65.0(undici@6.28.1)(ws@8.23.0)(zod@4.6.7):
+  openai@7.65.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
       undici: 6.28.1
-      ws: 8.23.0
+      ws: 8.23.1
       zod: 4.6.7
 
   optionator@0.9.4:
@@ -11494,30 +11318,6 @@ snapshots:
       prelude-ls: 1.2.1
       type-check: 0.4.0
       word-wrap: 1.2.5
-
-  oxc-parser@0.159.0:
-    dependencies:
-      '@oxc-project/types': 0.159.0
-    optionalDependencies:
-      '@oxc-parser/binding-android-arm-eabi': 0.159.0
-      '@oxc-parser/binding-android-arm64': 0.159.0
-      '@oxc-parser/binding-darwin-arm64': 0.159.0
-      '@oxc-parser/binding-darwin-x64': 0.159.0
-      '@oxc-parser/binding-freebsd-x64': 0.159.0
-      '@oxc-parser/binding-linux-arm-gnueabihf': 0.159.0
-      '@oxc-parser/binding-linux-arm-musleabihf': 0.159.0
-      '@oxc-parser/binding-linux-arm64-gnu': 0.159.0
-      '@oxc-parser/binding-linux-arm64-musl': 0.159.0
-      '@oxc-parser/binding-linux-ppc64-gnu': 0.159.0
-      '@oxc-parser/binding-linux-riscv64-gnu': 0.159.0
-      '@oxc-parser/binding-linux-riscv64-musl': 0.159.0
-      '@oxc-parser/binding-linux-s390x-gnu': 0.159.0
-      '@oxc-parser/binding-linux-x64-gnu': 0.159.0
-      '@oxc-parser/binding-linux-x64-musl': 0.159.0
-      '@oxc-parser/binding-openharmony-arm64': 0.159.0
-      '@oxc-parser/binding-win32-arm64-msvc': 0.159.0
-      '@oxc-parser/binding-win32-ia32-msvc': 0.159.0
-      '@oxc-parser/binding-win32-x64-msvc': 0.159.0
 
   oxc-parser@0.160.0:
     dependencies:
@@ -12728,7 +12528,7 @@ snapshots:
 
   ws@8.18.3: {}
 
-  ws@8.23.0: {}
+  ws@8.23.1: {}
 
   wsl-utils@0.1.0:
     dependencies:
