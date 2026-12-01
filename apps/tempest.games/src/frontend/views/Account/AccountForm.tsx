@@ -1,4 +1,4 @@
-import { useI, useO } from "@atom.io/react"
+import { useSetter, useValue } from "@atom.io/react"
 import type { ArkErrors } from "arktype"
 import type { ReadableToken, WritableToken } from "atom.io"
 import { capitalize } from "atom.io/internal"
@@ -41,27 +41,27 @@ export function AccountForm({
 	onCancel,
 	extraIssues,
 }: FormProps): React.ReactNode {
-	const input = useO(inputToken)
-	const setInput = useI(inputToken)
+	const input = useValue(inputToken)
+	const setInput = useSetter(inputToken)
 
-	const otc = useO(oneTimeCodeInputAtom)
-	const setOtc = useI(oneTimeCodeInputAtom)
+	const otc = useValue(oneTimeCodeInputAtom)
+	const setOtc = useSetter(oneTimeCodeInputAtom)
 
-	const otcEmailNew = useO(oneTimeCodeNewEmailInputAtom)
-	const setOtcEmailNew = useI(oneTimeCodeNewEmailInputAtom)
+	const otcEmailNew = useValue(oneTimeCodeNewEmailInputAtom)
+	const setOtcEmailNew = useSetter(oneTimeCodeNewEmailInputAtom)
 
-	const password = useO(passwordInputAtom)
-	const setPassword = useI(passwordInputAtom)
+	const password = useValue(passwordInputAtom)
+	const setPassword = useSetter(passwordInputAtom)
 
-	const buttonBlockActive = useO(buttonBlockActiveAtom)
-	const setButtonBlockActive = useI(buttonBlockActiveAtom)
+	const buttonBlockActive = useValue(buttonBlockActiveAtom)
+	const setButtonBlockActive = useSetter(buttonBlockActiveAtom)
 
-	const editingState = useO(accountEditingAtom)
-	const setEditing = useI(accountEditingAtom)
+	const editingState = useValue(accountEditingAtom)
+	const setEditing = useSetter(accountEditingAtom)
 
-	const issues = useO(issuesToken)
-	const otcLoginFieldLabel = useO(otcLoginFieldLabelSelector)
-	const otcVerifyFieldLabel = useO(otcVerifyFieldLabelSelector)
+	const issues = useValue(issuesToken)
+	const otcLoginFieldLabel = useValue(otcLoginFieldLabelSelector)
+	const otcVerifyFieldLabel = useValue(otcVerifyFieldLabelSelector)
 
 	const elementRef = useElement(inputElementToken)
 

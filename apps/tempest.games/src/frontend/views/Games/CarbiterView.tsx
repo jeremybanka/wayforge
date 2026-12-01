@@ -1,4 +1,4 @@
-import { useI, useLoadable, useO } from "@atom.io/react"
+import { useLoadable, useSetter, useValue } from "@atom.io/react"
 import type { appRouter } from "@backend/trpc-app-router"
 import type { foodItems } from "@database/tempest-db-schema"
 import { Temporal } from "@js-temporal/polyfill"
@@ -51,10 +51,10 @@ const EMPTY_MEALS: Record<MealName, string[]> = {
 }
 
 export function CarbiterView(): React.ReactNode {
-	const focusedMeal = useO(focusedMealNameAtom)
-	const focusedDate = useO(focusedDateAtom)
-	const newFoodItemName = useO(newFoodItemNameAtom)
-	const setNewFoodItemName = useI(newFoodItemNameAtom)
+	const focusedMeal = useValue(focusedMealNameAtom)
+	const focusedDate = useValue(focusedDateAtom)
+	const newFoodItemName = useValue(newFoodItemNameAtom)
+	const setNewFoodItemName = useSetter(newFoodItemNameAtom)
 	const change = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
 		setNewFoodItemName(e.target.value)
 	}, [])
@@ -66,7 +66,7 @@ export function CarbiterView(): React.ReactNode {
 		},
 		[focusedMeal],
 	)
-	const editedItemKeys = useO(foodItemsEditsKeysAtom)
+	const editedItemKeys = useValue(foodItemsEditsKeysAtom)
 	const totalDailyCarbs = useLoadable(totalDailyCarbsSelector, 0)
 	const totalDailyProtein = useLoadable(totalDailyProteinSelector, 0)
 	return (

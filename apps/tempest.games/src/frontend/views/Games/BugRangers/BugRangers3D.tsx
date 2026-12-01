@@ -1,4 +1,4 @@
-import { useO } from "@atom.io/react"
+import { useValue } from "@atom.io/react"
 import { myRoomKeySelector } from "@atom.io/realtime/client"
 import { usePullSelector } from "@atom.io/realtime/react"
 import { useSpring } from "@react-spring/three"
@@ -28,7 +28,7 @@ declare module "@react-three/fiber" {
 }
 
 export function BugRangers3D(): ReactNode {
-	const cameraTarget = useO(cameraTargetAtom)
+	const cameraTarget = useValue(cameraTargetAtom)
 	useSpring({
 		animatedCam: cameraTarget,
 		config: { mass: 1, tension: 170, friction: 26 },
@@ -57,7 +57,7 @@ export function BugRangers3D(): ReactNode {
 }
 
 function BugRangersExterior3D(): ReactNode {
-	const myRoomKey = useO(myRoomKeySelector)
+	const myRoomKey = useValue(myRoomKeySelector)
 	return myRoomKey ? <BugRangersInterior3D /> : null
 }
 function BugRangersInterior3D(): ReactNode {
@@ -77,7 +77,7 @@ function BugRangersInterior3D(): ReactNode {
 
 function CameraController({ target }: { target: number[] }) {
 	const controls = useRef<STD.OrbitControls>(null)
-	const controlsEnabled = useO(controlsEnabledAtom)
+	const controlsEnabled = useValue(controlsEnabledAtom)
 
 	useSpring({
 		animatedTarget: target,

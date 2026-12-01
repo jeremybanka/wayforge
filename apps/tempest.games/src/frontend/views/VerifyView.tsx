@@ -1,4 +1,4 @@
-import { useI, useO } from "@atom.io/react"
+import { useSetter, useValue } from "@atom.io/react"
 import type { ViewOf } from "atom.io"
 import { setState } from "atom.io"
 import { useEffect, useId } from "react"
@@ -17,9 +17,9 @@ type VerifyProps = {
 export function VerifyView({
 	route: [, tokenFromUrl],
 }: VerifyProps): React.ReactNode {
-	const auth = useO(authAtom)
-	const oneTimeCode = useO(oneTimeCodeInputAtom)
-	const setOneTimeCode = useI(oneTimeCodeInputAtom)
+	const auth = useValue(authAtom)
+	const oneTimeCode = useValue(oneTimeCodeInputAtom)
+	const setOneTimeCode = useSetter(oneTimeCodeInputAtom)
 
 	const codeInputId = `code-${useId()}`
 

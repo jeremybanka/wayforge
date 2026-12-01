@@ -1,4 +1,4 @@
-import { useJSON, useO } from "@atom.io/react"
+import { useJSON, useValue } from "@atom.io/react"
 import type { UserKey } from "@atom.io/realtime"
 import { ownersOfRooms } from "@atom.io/realtime"
 import { myUserKeyAtom } from "@atom.io/realtime/client"
@@ -198,13 +198,13 @@ function PlayerUsername({ userKey }: { userKey: UserKey }): ReactElement {
 }
 
 function PlayerTurnControls(): ReactElement {
-	const myUserKey = useO(myUserKeyAtom)
-	const myColor = useO(playerColorAtoms, myUserKey as UserKey)
+	const myUserKey = useValue(myUserKeyAtom)
+	const myColor = useValue(playerColorAtoms, myUserKey as UserKey)
 	const { socket } = useContext(RealtimeContext)
 	const gameSocket = socket as Socket<{}, PlayerActions>
-	const colorsChosen = useO(colorsChosenSelector)
-	const isMyTurn = useO(isMyTurnSelector)
-	const turnCanBeEnded = useO(turnCanBeEndedSelector)
+	const colorsChosen = useValue(colorsChosenSelector)
+	const isMyTurn = useValue(isMyTurnSelector)
+	const turnCanBeEnded = useValue(turnCanBeEndedSelector)
 	const turnInProgress = usePullAtom(turnInProgressAtom)
 	return (
 		<turn-controls>
@@ -406,13 +406,13 @@ function UserGroup({
 }
 
 function User({ userKey }: { userKey: UserKey }): ReactElement {
-	const myUserKey = useO(myUserKeyAtom)
+	const myUserKey = useValue(myUserKeyAtom)
 	const { myRoomKey } = useRealtimeRooms()
 	const relations = findRelations(ownersOfRooms, myRoomKey ?? `room::`)
-	const ownerKey = useO(relations.userKeyOfRoom)
+	const ownerKey = useValue(relations.userKeyOfRoom)
 	const username = usePullAtomFamilyMember(usernameAtoms, userKey)
 	const color = usePullAtomFamilyMember(playerColorAtoms, userKey) ?? `#555`
-	const currentTurn = useO(playerTurnSelector)
+	const currentTurn = useValue(playerTurnSelector)
 	return (
 		<figure.Animated layoutId={userKey} data-css-user>
 			{userKey === myUserKey ? (
@@ -435,7 +435,7 @@ function User({ userKey }: { userKey: UserKey }): ReactElement {
 function TurnBanner({ playerTurn }: { playerTurn: UserKey }): ReactElement {
 	const username = usePullAtomFamilyMember(usernameAtoms, playerTurn)
 	const playerColor = usePullAtomFamilyMember(playerColorAtoms, playerTurn)
-	const myUserKey = useO(myUserKeyAtom)
+	const myUserKey = useValue(myUserKeyAtom)
 	return (
 		<turn-banner>
 			<AnimatePresence mode="wait">

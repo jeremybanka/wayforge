@@ -1,4 +1,4 @@
-import { useI, useO } from "@atom.io/react"
+import { useSetter, useValue } from "@atom.io/react"
 import { TRPCClientError } from "@trpc/client"
 import { getState, setState } from "atom.io"
 import * as React from "react"
@@ -17,12 +17,12 @@ import { trpcClient } from "../services/trpc-client-service"
 import css from "./HomeView.module.css"
 
 export function HomeView(): React.ReactNode {
-	const setEmail = useI(emailInputAtom)
-	const setPassword = useI(passwordInputAtom)
-	const setOneTimeCode = useI(oneTimeCodeInputAtom)
-	const email = useO(emailLowercaseSelector)
-	const password = useO(passwordInputAtom)
-	const oneTimeCode = useO(oneTimeCodeInputAtom)
+	const setEmail = useSetter(emailInputAtom)
+	const setPassword = useSetter(passwordInputAtom)
+	const setOneTimeCode = useSetter(oneTimeCodeInputAtom)
+	const email = useValue(emailLowercaseSelector)
+	const password = useValue(passwordInputAtom)
+	const oneTimeCode = useValue(oneTimeCodeInputAtom)
 	const emailInputId = `email-${React.useId()}`
 	const passwordInputId = `password-${React.useId()}`
 	const oneTimeCodeInputId = `one-time-code-${React.useId()}`

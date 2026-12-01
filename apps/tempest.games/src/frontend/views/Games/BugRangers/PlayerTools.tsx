@@ -1,4 +1,4 @@
-import { useAtomicRef, useI, useO } from "@atom.io/react"
+import { useAtomicRef, useSetter, useValue } from "@atom.io/react"
 import type { UserKey } from "@atom.io/realtime"
 import { myUserKeyAtom } from "@atom.io/realtime/client"
 import { usePullAtom, usePullSelector } from "@atom.io/realtime/react"
@@ -63,8 +63,8 @@ const hitPoint = new THREE.Vector3()
 function PlayableTile({ myUserKey }: { myUserKey: UserKey }): ReactNode {
 	const ref = useAtomicRef(cameraAnchoredSphereAtom, useRef)
 	const { camera, raycaster, pointer } = useThree()
-	const setControlsEnabled = useI(controlsEnabledAtom)
-	const dragState = useO(dragStateAtom)
+	const setControlsEnabled = useSetter(controlsEnabledAtom)
+	const dragState = useValue(dragStateAtom)
 	const socket = usePlayerActions()
 
 	const startDrag = () => {
@@ -185,9 +185,9 @@ type PlayableCubeProps = {
 function PlayableCube({ myUserKey }: PlayableCubeProps): ReactNode {
 	const ref = useAtomicRef(cameraAnchoredSphereAtom, useRef)
 	const { camera, raycaster, pointer } = useThree()
-	const setControlsEnabled = useI(controlsEnabledAtom)
-	const dragState = useO(dragStateAtom)
-	const myColor = useO(playerColorAtoms, myUserKey)
+	const setControlsEnabled = useSetter(controlsEnabledAtom)
+	const dragState = useValue(dragStateAtom)
+	const myColor = useValue(playerColorAtoms, myUserKey)
 	const socket = usePlayerActions()
 
 	const startDrag = () => {
