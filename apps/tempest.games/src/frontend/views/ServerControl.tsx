@@ -1,14 +1,16 @@
 import type { RoomKey } from "@atom.io/realtime"
+import { usePullAtom } from "@atom.io/realtime/spa"
 import type { Children } from "@atom.io/spa"
 
 import type { ActualRoomName } from "../../library/room-names"
 import { cpuCountAtom } from "../../library/store"
 import type { RealtimeRoomsTools } from "../services/realtime-hooks"
-import { usePullAtom, useRealtimeRooms } from "../services/realtime-hooks"
+import { useRealtimeRooms } from "../services/realtime-hooks"
+import { realtimeSocket } from "../services/socket-auth-service"
 import css from "./ServerControl.module.css"
 
 export function ServerControl(): Children {
-	const cpuCount = usePullAtom(cpuCountAtom)
+	const cpuCount = usePullAtom(realtimeSocket, cpuCountAtom)
 	const { allRoomKeys, myRoomKey, myOwnedRoomKeys, roomSocket } =
 		useRealtimeRooms<ActualRoomName>()
 

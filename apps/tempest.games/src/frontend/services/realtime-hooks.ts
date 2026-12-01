@@ -1,4 +1,3 @@
-/** Temporary SPA bindings; upstream to @atom.io/realtime before release. */
 import type {
 	EventEmitter,
 	RoomKey,
@@ -7,12 +6,12 @@ import type {
 } from "@atom.io/realtime"
 import { ownersOfRooms, roomKeysAtom, usersInRooms } from "@atom.io/realtime"
 import * as RTC from "@atom.io/realtime/client"
+import { usePullAtom, useRealtimeService } from "@atom.io/realtime/spa"
 import type { Accessor } from "@atom.io/spa"
-import { onCleanup, onCommit, onMount, useGetter, useStore } from "@atom.io/spa"
+import { onCommit, useGetter, useSetter, useStore } from "@atom.io/spa"
 import type {
 	MutableAtomToken,
 	RegularAtomFamilyToken,
-	RegularAtomToken,
 	SelectorFamilyToken,
 	SelectorToken,
 	ViewOf,
@@ -20,14 +19,9 @@ import type {
 import { getInternalRelations, selector } from "atom.io"
 import type { Canonical } from "atom.io/foundations/canonical"
 import type { Json } from "atom.io/foundations/json"
-import type { RootStore, Transceiver } from "atom.io/internal"
-import {
-	findInStore,
-	getInternalRelationsFromStore,
-	setIntoStore,
-} from "atom.io/internal"
+import type { Transceiver } from "atom.io/internal"
+import { findInStore, getInternalRelationsFromStore } from "atom.io/internal"
 
-import { leaseRealtimeService as lease } from "./realtime-services"
 import { realtimeSocket } from "./socket-auth-service"
 
 const [ownedRoomKeysAtoms] = getInternalRelations(ownersOfRooms, `split`)
@@ -39,54 +33,43 @@ const myOwnedRoomKeysSelector = selector<readonly RoomKey[]>({
 	},
 })
 
-function usePull(
-	key: string,
-	create: (store: RootStore, socket: Socket) => () => void,
-): void {
-	const store = useStore()
-	onMount(() => {
-		onCleanup(lease(store, `pull:${key}`, () => create(store, realtimeSocket)))
-	})
-}
 export function useRealtimeConnection(): void {
-	const store = useStore()
-	onMount(() => {
+	const setSocketKey = useSetter(RTC.mySocketKeyAtom)
+	useRealtimeService(realtimeSocket, (_store, socket) => {
 		const connect = () => {
-			setIntoStore(
-				store,
-				RTC.mySocketKeyAtom,
-				realtimeSocket.id ? `socket::${realtimeSocket.id}` : undefined,
-			)
+			setSocketKey(socket.id ? `socket::${socket.id}` : undefined)
 		}
 		const disconnect = () => {
-			setIntoStore(store, RTC.mySocketKeyAtom, undefined)
+			setSocketKey(undefined)
 		}
 		connect()
-		realtimeSocket.on(`connect`, connect)
-		realtimeSocket.on(`disconnect`, disconnect)
-		onCleanup(() => {
-			realtimeSocket.off(`connect`, connect)
-			realtimeSocket.off(`disconnect`, disconnect)
+		socket.on(`connect`, connect)
+		socket.on(`disconnect`, disconnect)
+		return () => {
+			socket.off(`connect`, connect)
+			socket.off(`disconnect`, disconnect)
 			disconnect()
-		})
+		}
 	})
-}
-export function usePullAtom<J extends Json.Serializable>(
-	token: RegularAtomToken<J>,
-): Accessor<ViewOf<J>> {
-	usePull(token.key, (store, socket) => RTC.pullAtom(store, socket, token))
-	return useGetter(token)
 }
 export function usePullSelector<T>(
 	token: SelectorToken<T>,
 ): Accessor<ViewOf<T>> {
-	usePull(token.key, (store, socket) => RTC.pullSelector(store, socket, token))
+	// A selector has one dependency watcher. Share it across its mounted consumers.
+	useRealtimeService(realtimeSocket, (store, socket) =>
+		RTC.createSubscriber(
+			socket,
+			token.key,
+			() => RTC.pullSelector(store, socket, token),
+			{ store },
+		),
+	)
 	return useGetter(token)
 }
 export function usePullMutable<T extends Transceiver<any, any, any>>(
 	token: MutableAtomToken<T>,
 ): Accessor<ViewOf<T>> {
-	usePull(token.key, (store, socket) =>
+	useRealtimeService(realtimeSocket, (store, socket) =>
 		RTC.pullMutableAtom(store, socket, token),
 	)
 	return useGetter(token)
@@ -95,28 +78,23 @@ export function usePullAtomFamilyMember<
 	J extends Json.Serializable,
 	K extends Canonical,
 >(family: RegularAtomFamilyToken<J, K>, key: NoInfer<K>): Accessor<ViewOf<J>> {
-	const token = findInStore(useStore(), family, key)
-	usePull(token.key, (store, socket) =>
+	useRealtimeService(realtimeSocket, (store, socket) =>
 		RTC.pullAtomFamilyMember(store, socket, family, key),
 	)
-	return useGetter(token)
+	return useGetter(family, key)
 }
 export function usePullSelectorFamilyMember<T, K extends Canonical>(
 	family: SelectorFamilyToken<T, K>,
 	key: NoInfer<K>,
 ): Accessor<ViewOf<T>> {
-	const token = findInStore(useStore(), family, key)
-	usePull(token.key, (store, socket) =>
-		RTC.pullSelectorFamilyMember(store, socket, family, key),
-	)
-	return useGetter(token)
+	return usePullSelector(findInStore(useStore(), family, key))
 }
 export function useRealtimeRooms<
 	RoomNames extends string = string,
 >(): RealtimeRoomsTools<RoomNames> {
 	const store = useStore()
 	const getRoomKeys = usePullMutable(roomKeysAtom)
-	const getUserKey = usePullAtom(RTC.myUserKeyAtom)
+	const getUserKey = usePullAtom(realtimeSocket, RTC.myUserKeyAtom)
 	const getRoomKey = useGetter(RTC.myRoomKeySelector)
 	const [users, rooms] = getInternalRelationsFromStore(
 		store,
@@ -131,15 +109,17 @@ export function useRealtimeRooms<
 	// Each subscription follows its own identity; SPA owns replacement and cleanup.
 	onCommit(getUserKey, (user) => {
 		if (!user) return
-		const releaseRooms = lease(
+		const releaseRooms = RTC.pullMutableAtomFamilyMember(
 			store,
-			`pull:${findInStore(store, rooms, user).key}`,
-			() => RTC.pullMutableAtomFamilyMember(store, realtimeSocket, rooms, user),
+			realtimeSocket,
+			rooms,
+			user,
 		)
-		const releaseOwned = lease(
+		const releaseOwned = RTC.pullMutableAtomFamilyMember(
 			store,
-			`pull:${findInStore(store, owned, user).key}`,
-			() => RTC.pullMutableAtomFamilyMember(store, realtimeSocket, owned, user),
+			realtimeSocket,
+			owned,
+			user,
 		)
 		return () => {
 			releaseRooms()
@@ -148,15 +128,17 @@ export function useRealtimeRooms<
 	})
 	onCommit(getRoomKey, (room) => {
 		if (!room) return
-		const releaseUsers = lease(
+		const releaseUsers = RTC.pullMutableAtomFamilyMember(
 			store,
-			`pull:${findInStore(store, users, room).key}`,
-			() => RTC.pullMutableAtomFamilyMember(store, realtimeSocket, users, room),
+			realtimeSocket,
+			users,
+			room,
 		)
-		const releaseOwners = lease(
+		const releaseOwners = RTC.pullMutableAtomFamilyMember(
 			store,
-			`pull:${findInStore(store, owners, room).key}`,
-			() => RTC.pullMutableAtomFamilyMember(store, realtimeSocket, owners, room),
+			realtimeSocket,
+			owners,
+			room,
 		)
 		return () => {
 			releaseUsers()

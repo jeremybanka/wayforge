@@ -1,5 +1,9 @@
-import { type Children, onCleanup, onMount } from "@atom.io/spa"
-import { Group } from "@atom.io/spa/three"
+import { type Children, onCleanup } from "@atom.io/spa"
+import {
+	BufferGeometry,
+	LineBasicMaterial,
+	LineSegments,
+} from "@atom.io/spa/three"
 import * as THREE from "three"
 
 /**
@@ -34,99 +38,66 @@ export function HexGridHelper({
 	y?: number
 	dashed?: boolean
 }): Children {
-	let group: THREE.Object3D | null = null
-
-	const { geometry, dashSize, gapSize } = (() => {
-		// --- math helpers for flat-top hexes ---
-		// const TAU = Math.PI * 2
-		const angles = [0, 60, 120, 180, 240, 300].map((a) => (a * Math.PI) / 180)
-		const cos = (a: number) => Math.cos(a)
-		const sin = (a: number) => Math.sin(a)
-
-		// axial (q, r) -> world (x, z) for flat-top hex layout
-		const axialToXZ = (q: number, r: number) => {
-			const x = radius * (1.5 * q)
-			const z = radius * (Math.sqrt(3) * (r + q / 2))
-			return new THREE.Vector2(x, z)
-		}
-
-		// compute bounds in axial space that cover the requested square-ish extent in world space
-		const maxQ = Math.ceil((size * 2) / (1.5 * radius))
-		const maxR = Math.ceil((size * 2) / (Math.sqrt(3) * radius))
-
-		// Prebuild one unit hex (6 vertices) around origin in XZ plane
-		const unit = angles.map(
-			(a) => new THREE.Vector3(radius * cos(a), 0, radius * sin(a)),
-		)
-
-		// We'll push segment endpoints (two points per edge) for each hex
-		const positions: number[] = []
-
-		for (let q = -maxQ; q <= maxQ; q++) {
-			for (let r = -maxR; r <= maxR; r++) {
-				const c = axialToXZ(q, r)
-				// Cull hexes outside the square-ish world bounds to limit segment count
-				if (Math.abs(c.x) > size + radius || Math.abs(c.y) > size + radius)
-					continue
-
-				// Translate unit hex to this center
-				for (let i = 0; i < 6; i++) {
-					const a = unit[i]
-					const b = unit[(i + 1) % 6]
-					positions.push(a.x + c.x, 0, a.z + c.y)
-					positions.push(b.x + c.x, 0, b.z + c.y)
-				}
-			}
-		}
-
-		const _geometry = new THREE.BufferGeometry()
-		_geometry.setAttribute(
-			`position`,
-			new THREE.Float32BufferAttribute(positions, 3),
-		)
-		_geometry.computeBoundingSphere()
-
-		// Reasonable dashed defaults relative to radius
-		const _dashSize = radius * 0.6
-		const _gapSize = radius * 0.6
-
-		return { geometry: _geometry, dashSize: _dashSize, gapSize: _gapSize }
-	})()
-
-	const material = (() => {
-		if (dashed) {
-			const m = new THREE.LineDashedMaterial({
+	const dashedMaterial = dashed
+		? new THREE.LineDashedMaterial({
 				color,
 				transparent: opacity < 1,
 				opacity,
-				dashSize,
-				gapSize,
+				dashSize: radius * 0.6,
+				gapSize: radius * 0.6,
 			})
-			return m
-		}
-		return new THREE.LineBasicMaterial({
-			color,
-			transparent: opacity < 1,
-			opacity,
-		})
-	})()
-
-	onMount(() => {
-		const lines = new THREE.LineSegments(geometry, material)
-		lines.position.y = y + 0.0001
-		if (dashed) lines.computeLineDistances()
-		group!.add(lines)
+		: undefined
+	if (dashedMaterial) {
 		onCleanup(() => {
-			lines.removeFromParent()
-			geometry.dispose()
-			material.dispose()
+			dashedMaterial.dispose()
 		})
-	})
+	}
+
 	return (
-		<Group
-			ref={(object) => {
-				group = object
+		<LineSegments
+			args={[undefined, dashedMaterial]}
+			position={[0, y + 0.0001, 0]}
+			ref={(lines) => {
+				if (!lines) return
+				lines.geometry.setAttribute(`position`, gridPositions(size, radius))
+				lines.geometry.computeBoundingSphere()
+				if (dashed) lines.computeLineDistances()
 			}}
-		/>
+		>
+			<BufferGeometry />
+			{dashed ? null : (
+				<LineBasicMaterial
+					color={color}
+					transparent={opacity < 1}
+					opacity={opacity}
+				/>
+			)}
+		</LineSegments>
 	)
+}
+
+function gridPositions(
+	size: number,
+	radius: number,
+): THREE.Float32BufferAttribute {
+	const corners = Array.from({ length: 6 }, (_, i) => {
+		const angle = (i * 60 * Math.PI) / 180
+		return [radius * Math.cos(angle), radius * Math.sin(angle)] as const
+	})
+	const maxQ = Math.ceil((size * 2) / (1.5 * radius))
+	const maxR = Math.ceil((size * 2) / (Math.sqrt(3) * radius))
+	const positions: number[] = []
+	for (let q = -maxQ; q <= maxQ; q++) {
+		for (let r = -maxR; r <= maxR; r++) {
+			const x = radius * (1.5 * q)
+			const z = radius * (Math.sqrt(3) * (r + q / 2))
+			if (Math.abs(x) > size + radius || Math.abs(z) > size + radius) continue
+			for (let i = 0; i < corners.length; i++) {
+				const a = corners[i]
+				const b = corners[(i + 1) % corners.length]
+				positions.push(x + a[0], 0, z + a[1], x + b[0], 0, z + b[1])
+			}
+		}
+	}
+	return new THREE.Float32BufferAttribute(positions, 3)
 }

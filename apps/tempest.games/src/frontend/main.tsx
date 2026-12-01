@@ -1,10 +1,10 @@
 import "./globals.css"
-import "@atom.io/spa-devtools/css"
+import "@atom.io/devtools/css"
 
+import { AtomIODevtools } from "@atom.io/devtools"
 import { render } from "@atom.io/spa"
 import { floatingCapability } from "@atom.io/spa/floating"
 import { motionCapability } from "@atom.io/spa/motion"
-import { AtomIODevtools } from "@atom.io/spa-devtools"
 
 import { env } from "../library/env.ts"
 import { AppShell } from "./AppShell.tsx"

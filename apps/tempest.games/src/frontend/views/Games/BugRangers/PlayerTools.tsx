@@ -1,5 +1,6 @@
 import type { UserKey } from "@atom.io/realtime"
 import { myUserKeyAtom } from "@atom.io/realtime/client"
+import { usePullAtom } from "@atom.io/realtime/spa"
 import type { Children } from "@atom.io/spa"
 import { onCleanup, useGetter, useSetter } from "@atom.io/spa"
 import { onSceneFrame } from "@atom.io/spa/renderer"
@@ -25,7 +26,8 @@ import {
 	tileOwnerAtoms,
 	turnInProgressAtom,
 } from "../../../../library/bug-rangers-game-state"
-import { usePullAtom, usePullSelector } from "../../../services/realtime-hooks"
+import { usePullSelector } from "../../../services/realtime-hooks"
+import { realtimeSocket } from "../../../services/socket-auth-service"
 import {
 	controlsEnabledAtom,
 	mayPlaceCubeSelector,
@@ -41,7 +43,7 @@ import {
 } from "./scene-state"
 
 export function PlayerTools(): Children {
-	const myUserKey = usePullAtom(myUserKeyAtom)
+	const myUserKey = usePullAtom(realtimeSocket, myUserKeyAtom)
 	const mayPlaceTile = usePullSelector(mayPlaceTileSelector)
 	const mayPlaceCube = usePullSelector(mayPlaceCubeSelector)
 	return (

@@ -1,3 +1,4 @@
+import { usePullAtom } from "@atom.io/realtime/spa"
 import type { Children } from "@atom.io/spa"
 import {
 	onCleanup,
@@ -26,11 +27,11 @@ import {
 	winningTilesSelector,
 } from "../../../../library/bug-rangers-game-state"
 import {
-	usePullAtom,
 	usePullAtomFamilyMember,
 	usePullSelector,
 	usePullSelectorFamilyMember,
 } from "../../../services/realtime-hooks"
+import { realtimeSocket } from "../../../services/socket-auth-service"
 import {
 	cameraTargetAtom,
 	isMyTurnSelector,
@@ -196,7 +197,7 @@ export function GameTileActual(props: {
 	const tile3dPosition = getState(tile3dPositionSelectors, props.key)
 	const [x, _, z] = tile3dPosition
 
-	const turnInProgress = usePullAtom(turnInProgressAtom)
+	const turnInProgress = usePullAtom(realtimeSocket, turnInProgressAtom)
 
 	const status = usePullSelectorFamilyMember(tileStatusSelectors, props.key)
 

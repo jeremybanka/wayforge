@@ -1,6 +1,10 @@
 import type { RoomKey, UserKey } from "@atom.io/realtime"
-import { ownersOfRooms } from "@atom.io/realtime"
-import { myUserKeyAtom } from "@atom.io/realtime/client"
+import {
+	myRoomKeySelector,
+	myUserKeyAtom,
+	roomOwnerSelector,
+} from "@atom.io/realtime/client"
+import { usePullAtom } from "@atom.io/realtime/spa"
 import type { Children } from "@atom.io/spa"
 import {
 	onCleanup,
@@ -9,7 +13,7 @@ import {
 	useGetter,
 	useSetter,
 } from "@atom.io/spa"
-import { findRelations, setState } from "atom.io"
+import { setState } from "atom.io"
 import type { Socket } from "socket.io-client"
 
 import type {
@@ -35,7 +39,6 @@ import { isAdminAtom } from "../../../../library/store"
 import { usernameAtoms } from "../../../../library/username-state"
 import * as userSvg from "../../../<svg>"
 import {
-	usePullAtom,
 	usePullAtomFamilyMember,
 	usePullMutable,
 	usePullSelector,
@@ -54,7 +57,7 @@ import { cube, tile } from "./Icons"
 const svg = { ...userSvg, cube, tile }
 export function BugRangersUI(): Children {
 	const { myRoomKey } = useRealtimeRooms()
-	const myUserKey = usePullAtom(myUserKeyAtom)
+	const myUserKey = usePullAtom(socket, myUserKeyAtom)
 	return (
 		<bug-rangers-ui className={css.class}>
 			{myUserKey() ? <UserInterior /> : null}
@@ -89,7 +92,7 @@ function Exterior(): Children {
 
 function Interior(props: { key: readonly [UserKey, RoomKey] }): Children {
 	const [myUserKey] = props.key
-	const gameState = usePullAtom(gameStateAtom)
+	const gameState = usePullAtom(socket, gameStateAtom)
 	const myRemainingTiles = usePullAtomFamilyMember(
 		playerRemainingTilesAtoms,
 		myUserKey,
@@ -121,14 +124,12 @@ function Interior(props: { key: readonly [UserKey, RoomKey] }): Children {
 }
 
 function UserInterior(): Children | null {
-	const isAdmin = usePullAtom(isAdminAtom)
+	const isAdmin = usePullAtom(socket, isAdminAtom)
 	return <>{isAdmin() ? <Devtools /> : null}</>
 }
 
 function RoomModule(): Children {
-	useRealtimeRooms()
-
-	const gameState = usePullAtom(gameStateAtom)
+	const gameState = usePullAtom(socket, gameStateAtom)
 
 	return (
 		<room-module>
@@ -144,8 +145,8 @@ function RoomModule(): Children {
 }
 
 function Devtools(): Children {
-	const showBugRangersDevtools = usePullAtom(showBugRangersDevtoolsAtom)
-	const { myRoomKey } = useRealtimeRooms()
+	const showBugRangersDevtools = useGetter(showBugRangersDevtoolsAtom)
+	const myRoomKey = useGetter(myRoomKeySelector)
 
 	return (
 		<>
@@ -170,8 +171,8 @@ function Devtools(): Children {
 }
 
 function DevtoolsInterior(): Children {
-	const gameState = usePullAtom(gameStateAtom)
-	const turnNumber = usePullAtom(turnNumberAtom)
+	const gameState = usePullAtom(socket, gameStateAtom)
+	const turnNumber = usePullAtom(socket, turnNumberAtom)
 	const playerTurn = usePullSelector(playerTurnSelector)
 	return (
 		<>
@@ -180,7 +181,7 @@ function DevtoolsInterior(): Children {
 					`Setup`
 				) : (
 					<>
-						<PlayerUsername key={playerTurn() ?? `user::$_NONE_$`} />
+						{playerTurn() ? <PlayerUsername key={playerTurn()!} /> : null}
 						{` `}playing turn {turnNumber()}
 					</>
 				)}
@@ -201,7 +202,7 @@ function PlayerTurnControls(props: { key: UserKey }): Children {
 	const colorsChosen = useGetter(colorsChosenSelector)
 	const isMyTurn = useGetter(isMyTurnSelector)
 	const turnCanBeEnded = useGetter(turnCanBeEndedSelector)
-	const turnInProgress = usePullAtom(turnInProgressAtom)
+	const turnInProgress = usePullAtom(socket, turnInProgressAtom)
 	return (
 		<turn-controls>
 			{myColor() === null ? (
@@ -388,9 +389,8 @@ function UserGroup(props: {
 
 function User(props: { key: UserKey }): Children {
 	const myUserKey = useGetter(myUserKeyAtom)
-	const { myRoomKey } = useRealtimeRooms()
-	const relations = findRelations(ownersOfRooms, myRoomKey() ?? `room::`)
-	const ownerKey = useGetter(relations.userKeyOfRoom)
+	const myRoomKey = useGetter(myRoomKeySelector)
+	const ownerKey = useGetter(roomOwnerSelector)
 	const username = usePullAtomFamilyMember(usernameAtoms, props.key)
 	const color = usePullAtomFamilyMember(playerColorAtoms, props.key)
 	const currentTurn = useGetter(playerTurnSelector)
