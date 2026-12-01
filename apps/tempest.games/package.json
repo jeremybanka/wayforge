@@ -98,7 +98,7 @@
 		"drizzle-kit": "0.31.11",
 		"eslint": "10.16.0",
 		"flightdeck": "workspace:*",
-		"lasertag": "0.10.0",
+		"lasertag": "0.10.1",
 		"typescript": "7.0.2",
 		"vite": "8.4.0",
 		"vitest": "5.1.2"
