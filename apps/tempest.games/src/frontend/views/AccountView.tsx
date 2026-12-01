@@ -1,4 +1,4 @@
-import { useO } from "@atom.io/react"
+import { useValue } from "@atom.io/react"
 import { getState, setState } from "atom.io"
 import React, { useEffect } from "react"
 
@@ -27,8 +27,8 @@ import { AccountForm } from "./Account/AccountForm"
 import css from "./AccountView.module.css"
 
 export function AccountView(): React.ReactNode {
-	const auth = useO(authAtom)
-	const usernameIsTaken = useO(isUsernameTakenQuerySelector)
+	const auth = useValue(authAtom)
+	const usernameIsTaken = useValue(isUsernameTakenQuerySelector)
 
 	useEffect(() => {
 		if (auth) setState(emailInputAtom, auth.email)

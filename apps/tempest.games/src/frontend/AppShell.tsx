@@ -1,4 +1,4 @@
-import { useO } from "@atom.io/react"
+import { useValue } from "@atom.io/react"
 import {
 	autoUpdate,
 	flip,
@@ -36,9 +36,9 @@ import { VerifyView } from "./views/VerifyView"
 IMPLICIT.STORE.loggers[0].logLevel = `warn`
 
 export function AppShell(): React.ReactNode {
-	const route = useO(routeSelector)
-	const auth = useO(authAtom)
-	const connectionError = useO(connectionErrorAtom)
+	const route = useValue(routeSelector)
+	const auth = useValue(authAtom)
+	const connectionError = useValue(connectionErrorAtom)
 
 	const [accountPopOverIsOpen, setAccountPopOverOpen] = React.useState(false)
 	const { refs, floatingStyles, context } = useFloating({
@@ -57,7 +57,7 @@ export function AppShell(): React.ReactNode {
 		role,
 	])
 
-	const appVersion = useO(appVersionSelector)
+	const appVersion = useValue(appVersionSelector)
 
 	return (
 		<app-shell className={css.class}>

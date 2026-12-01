@@ -1,4 +1,4 @@
-import { useO } from "@atom.io/react"
+import { useValue } from "@atom.io/react"
 import type { UserKey } from "@atom.io/realtime"
 import type { ReactNode, Ref } from "react"
 import * as THREE from "three"
@@ -53,7 +53,7 @@ function CubeTokenLayer({
 	ownerKey,
 }: CubeTokenLayerProps): ReactNode {
 	const radius = count * 0.1 + 0.1
-	const color = useO(playerColorAtoms, ownerKey) ?? `#555`
+	const color = useValue(playerColorAtoms, ownerKey) ?? `#555`
 	return (
 		<group position={position} rotation={rOffset}>
 			{count === 1 ? (

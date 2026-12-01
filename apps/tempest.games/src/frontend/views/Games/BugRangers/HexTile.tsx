@@ -1,4 +1,4 @@
-import { useO } from "@atom.io/react"
+import { useValue } from "@atom.io/react"
 import {
 	usePullAtom,
 	usePullAtomFamilyMember,
@@ -131,7 +131,7 @@ export function GameTilePreview({
 	const [boardA, boardB, boardC] = coordinates
 	const tile3dPosition = getState(tile3dPositionSelectors, coordinatesSerialized)
 	const [x, _, z] = tile3dPosition
-	const closestPlayableZone = useO(closestPlayableZoneSelector)
+	const closestPlayableZone = useValue(closestPlayableZoneSelector)
 	const isClosest = closestPlayableZone === coordinatesSerialized
 
 	if (boardA + boardB + boardC !== 0) {

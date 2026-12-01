@@ -1,4 +1,4 @@
-import { useJSON, useO } from "@atom.io/react"
+import { useJSON, useValue } from "@atom.io/react"
 import { type RoomKey, roomKeysAtom } from "@atom.io/realtime"
 import type { RealtimeRoomsTools } from "@atom.io/realtime/react"
 import { usePullAtom, useRealtimeRooms } from "@atom.io/realtime/react"
@@ -14,7 +14,7 @@ export function ServerControl(): React.ReactNode {
 	const { myRoomKey, myOwnedRoomsAtom, roomSocket } =
 		useRealtimeRooms<ActualRoomName>()
 
-	const myOwnedRoomKeys = useO(myOwnedRoomsAtom)
+	const myOwnedRoomKeys = useValue(myOwnedRoomsAtom)
 
 	return (
 		<server-control className={css.class}>
