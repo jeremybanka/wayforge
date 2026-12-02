@@ -1,20 +1,32 @@
 import "./globals.css"
 import "@atom.io/devtools/css"
 
-import { AtomIODevtools } from "@atom.io/devtools/react"
-import { RealtimeProvider } from "@atom.io/realtime/react"
-import { StrictMode } from "react"
-import { createRoot } from "react-dom/client"
+import { AtomIODevtools } from "@atom.io/devtools"
+import { render } from "@atom.io/spa"
+import { floatingCapability } from "@atom.io/spa/floating"
+import { motionCapability } from "@atom.io/spa/motion"
 
 import { env } from "../library/env.ts"
 import { AppShell } from "./AppShell.tsx"
-import { realtimeSocket } from "./services/socket-auth-service.ts"
+import { useRealtimeConnection } from "./services/realtime-hooks.ts"
 
-createRoot(document.getElementById(`root`)!).render(
-	<StrictMode>
-		<RealtimeProvider socket={realtimeSocket}>
-			<AppShell />
-			<AtomIODevtools hideByDefault={env.VITE_HIDE_DEVTOOLS} />
-		</RealtimeProvider>
-	</StrictMode>,
+render(
+	() => {
+		useRealtimeConnection()
+		return (
+			<>
+				<AppShell />
+				<AtomIODevtools hideByDefault={env.VITE_HIDE_DEVTOOLS} />
+			</>
+		)
+	},
+	document.getElementById(`root`)!,
+	{
+		capabilities: [
+			motionCapability({
+				layoutTransition: { duration: 0.45, ease: [0.4, 0, 0.1, 1] },
+			}),
+			floatingCapability(),
+		],
+	},
 )
