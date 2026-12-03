@@ -52,7 +52,7 @@
 		"watch:types": "tsc --watch --noEmit"
 	},
 	"dependencies": {
-		"@ai-sdk/openai": "4.0.126",
+		"@ai-sdk/openai": "4.0.127",
 		"@atom.io/devtools": "0.2.3",
 		"@atom.io/react": "0.3.0",
 		"@atom.io/realtime": "0.2.1",
@@ -65,7 +65,7 @@
 		"@t3-oss/env-core": "0.13.11",
 		"@trpc/client": "11.35.1",
 		"@trpc/server": "11.35.1",
-		"ai": "7.0.186",
+		"ai": "7.0.187",
 		"arktype": "2.2.10",
 		"atom.io": "0.54.21",
 		"cron": "4.4.2",
