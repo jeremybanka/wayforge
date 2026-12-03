@@ -764,8 +764,8 @@ importers:
         specifier: 0.3.1
         version: 0.3.1(arktype@2.2.10)(supports-color@11.0.0)(zod@4.6.7)
       openai:
-        specifier: 7.66.0
-        version: 7.66.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7)
+        specifier: 7.68.0
+        version: 7.68.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7)
       tonnage:
         specifier: 0.5.2
         version: 0.5.2(galley.md@0.3.1(arktype@2.2.10)(supports-color@11.0.0)(zod@4.6.7))
@@ -5479,8 +5479,8 @@ packages:
     resolution: {integrity: sha512-YgBpdJHPyQ2UE5x+hlSXcnejzAvD0b22U2OuAP+8OnlJT+PjWPxtgmGqKKc+RgTM63U9gN0YzrYc71R2WT/hTA==}
     engines: {node: '>=18'}
 
-  openai@7.66.0:
-    resolution: {integrity: sha512-AXfQi48W5iEJkDrIy5eJbrHTQ47bq+3FNkGQ/9IvrZW5Iu3ySRiFooX0EvKbYntNc7QeiMY/GqzaenacsYEjXA==}
+  openai@7.68.0:
+    resolution: {integrity: sha512-39mz1phfi3O0VplxCnHXHnW7BE+yhcveF7RsLEn9s5zEXdhoknrxd56xErTNVj7NbBsuzPIM1YYCUY6zj+a8OQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -10962,7 +10962,7 @@ snapshots:
       is-inside-container: 1.0.0
       wsl-utils: 0.1.0
 
-  openai@7.66.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7):
+  openai@7.68.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
       undici: 6.28.1
       ws: 8.23.1
