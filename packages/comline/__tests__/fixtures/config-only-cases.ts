@@ -67,12 +67,9 @@ export const arkHookSchema = type({
 	"label?": `string`,
 	release: {
 		"+": `reject`,
-		resolveDelta: type(`Function`).narrow(
-			(value): value is Resolver => typeof value === `function`,
-		),
-		policy: type(`Function`).narrow(
-			(value): value is Policy => typeof value === `function`,
-		),
+		// Check that hooks are functions at runtime and declare their signatures for TypeScript.
+		resolveDelta: type(`Function`).as<Resolver>(),
+		policy: type(`Function`).as<Policy>(),
 	},
 	secret: `string`,
 	created: `Date`,

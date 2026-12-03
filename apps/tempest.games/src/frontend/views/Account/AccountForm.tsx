@@ -59,7 +59,7 @@ export function AccountForm({
 	const editingState = useValue(accountEditingAtom)
 	const setEditing = useSetter(accountEditingAtom)
 
-	const issues = useValue(issuesToken)
+	const issues = useValue(issuesToken)?.issues
 	const otcLoginFieldLabel = useValue(otcLoginFieldLabelSelector)
 	const otcVerifyFieldLabel = useValue(otcVerifyFieldLabelSelector)
 

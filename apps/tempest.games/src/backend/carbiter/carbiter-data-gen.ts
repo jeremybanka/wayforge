@@ -1,6 +1,11 @@
 import { createOpenAI } from "@ai-sdk/openai"
-import { generateText, type LanguageModel, type ModelMessage, Output } from "ai"
-import type { distill, Type } from "arktype"
+import {
+	type FlexibleSchema,
+	generateText,
+	type LanguageModel,
+	type ModelMessage,
+	Output,
+} from "ai"
 import { type } from "arktype"
 import { Squirrel } from "varmint"
 
@@ -16,8 +21,6 @@ type GenerateOptions = {
 	model: LanguageModel
 }
 
-type Generated<T> = distill.Out<T> extends infer Output ? Output : never
-
 const openai = createOpenAI({
 	apiKey: env.API_KEY_OPENAI ?? ``,
 })
@@ -29,15 +32,13 @@ export type NutritionFacts = {
 }
 
 function createSquirreledGenerator<T>(
-	schema: Type<T>,
+	schema: FlexibleSchema<T>,
 	model: LanguageModel,
-): ({ messages, model }: GenerateOptions) => Promise<Generated<T>> {
-	const generate = async ({
-		messages,
-	}: GenerateOptions): Promise<Generated<T>> => {
+): ({ messages, model }: GenerateOptions) => Promise<T> {
+	const generate = async ({ messages }: GenerateOptions): Promise<T> => {
 		const { output } = await generateText({
 			model,
-			output: Output.object({ schema }),
+			output: Output.object<T>({ schema }),
 			messages,
 		})
 		return output
