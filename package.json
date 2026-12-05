@@ -49,7 +49,7 @@
 		"@changesets/config": "4.1.0",
 		"@correctlyjs/schemars": "0.0.6",
 		"@dotenvx/dotenvx": "2.38.2",
-		"@dprint/json": "0.26.0",
+		"@dprint/json": "0.27.0",
 		"@dprint/markdown": "0.29.1",
 		"@dprint/oxc": "0.53.0",
 		"@dprint/toml": "0.10.0",

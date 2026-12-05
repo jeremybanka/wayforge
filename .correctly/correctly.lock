@@ -8,9 +8,9 @@
     },
     "https://dprint.dev/schemas/v0.json": {
       "digest": "498dac743cca87c228fbdbaa5d7fa4945d7e445103ca16a9ec5646ee92dddf3f",
-      "discoveredAt": "2026-12-03T20:10:47.879Z",
+      "discoveredAt": "2026-12-05T03:58:08.595Z",
       "packages": {
-        "@dprint/json": "0.26.0",
+        "@dprint/json": "0.27.0",
         "@dprint/markdown": "0.29.1",
         "@dprint/oxc": "0.53.0",
         "@dprint/toml": "0.10.0",
