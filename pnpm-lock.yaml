@@ -208,17 +208,17 @@ importers:
         specifier: 2.38.2
         version: 2.38.2
       '@dprint/json':
-        specifier: 0.27.0
-        version: 0.27.0
+        specifier: 0.28.1
+        version: 0.28.1
       '@dprint/markdown':
-        specifier: 0.29.1
-        version: 0.29.1
+        specifier: 0.30.1
+        version: 0.30.1
       '@dprint/oxc':
-        specifier: 0.53.0
-        version: 0.53.0
+        specifier: 0.53.1
+        version: 0.53.1
       '@dprint/toml':
-        specifier: 0.10.0
-        version: 0.10.0
+        specifier: 0.11.1
+        version: 0.11.1
       '@typescript-eslint/parser':
         specifier: 8.74.0
         version: 8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
@@ -1193,8 +1193,8 @@ packages:
     cpu: [x64]
     os: [freebsd]
 
-  '@dprint/json@0.27.0':
-    resolution: {integrity: sha512-9blCnqxzJUdB3KOgjf54SVG8GZ/pU3KEOAUu/u1ZdssfP0dugaA+eS6QtMm9t9W1DooXpdcbodGahTkpPWzWzw==}
+  '@dprint/json@0.28.1':
+    resolution: {integrity: sha512-OlB+zm8z8TxeFLZZonT9jBYVTfSayBusWTYsyQITXPJrYm1LXGUcR3qv8Fx8Mj9mzGPvNA6yBjRc/cCAq4/AtA==}
 
   '@dprint/linux-arm64-glibc@0.66.1':
     resolution: {integrity: sha512-7LUmlw/k2eNvgxKs5Yg2unCmL9dnWccv/Oczxd+lHxhH6nBDaB5gj+FISk2XcQET89+EQfM5uEI2/wcA1KZCvw==}
@@ -1265,14 +1265,14 @@ packages:
   '@dprint/markdown@0.28.2':
     resolution: {integrity: sha512-F1kIIh1WtRTWMjKv9M9xOkpqiAjdQWP6ROkQfHIHVyyZF3NLKhb/9SRsd2GzISMMTfwRcq/0Arz0Q7+X26RC7w==}
 
-  '@dprint/markdown@0.29.1':
-    resolution: {integrity: sha512-7X6GRUtZ734SKwl7ti55oI+riLmgyUDsW2YMWQbzFMcVO9GknBc6F5UO+KvClIKOVRzjFvwq3Anr8q35wGgG2A==}
+  '@dprint/markdown@0.30.1':
+    resolution: {integrity: sha512-pEBMCZ3XDnDGemlwOtiMILV6+D5jug/SThMUSm19WkMg/x1SnU0itcf03cdecQc8u4tMugJWKCMAzubOxJhaXw==}
 
-  '@dprint/oxc@0.53.0':
-    resolution: {integrity: sha512-5PHWIpdx/O5/3Buoag1IKIFqX+13vFsJU6htQ9SgVRg/9vxcYGy7kpZt+D78CXtR5bEP1U3zRvO9zbKQgvfNmQ==}
+  '@dprint/oxc@0.53.1':
+    resolution: {integrity: sha512-2wOWoy61hhijNI8BQ+wN7kIN0S1toRiqgyarZTaSSjSSJQCHY34Iqe37Xkjb8brV6pduI/z+ocw1z1IydV9Fbw==}
 
-  '@dprint/toml@0.10.0':
-    resolution: {integrity: sha512-SpPR0PucvclZG1TpGuN0RdxLjcM+h56Eibif9G3ptaSYxtmEUdW1iP1Dex1LFo/yB9EPM3WoOZhl4gDHHZfDjA==}
+  '@dprint/toml@0.11.1':
+    resolution: {integrity: sha512-Yc3vMyOnc6iaRGx8QyA/BwZzxG3ZxtVUrydN603wT7mizCPvN5w5WIVV+7EMAkO5c9PbY30NZhK7AQQ1aQndPQ==}
 
   '@dprint/win32-arm64@0.66.1':
     resolution: {integrity: sha512-Gqwu7lHQ8LRd/N+PAFuCHQcKuXrUtCmaJfkVZ5cwZ40cfmNbF7pa7KcreTN1CuUWzWShE0izAHsBETov4aNtZg==}
@@ -7124,7 +7124,7 @@ snapshots:
   '@dprint/freebsd-x64@0.66.1':
     optional: true
 
-  '@dprint/json@0.27.0': {}
+  '@dprint/json@0.28.1': {}
 
   '@dprint/linux-arm64-glibc@0.66.1':
     optional: true
@@ -7161,11 +7161,11 @@ snapshots:
 
   '@dprint/markdown@0.28.2': {}
 
-  '@dprint/markdown@0.29.1': {}
+  '@dprint/markdown@0.30.1': {}
 
-  '@dprint/oxc@0.53.0': {}
+  '@dprint/oxc@0.53.1': {}
 
-  '@dprint/toml@0.10.0': {}
+  '@dprint/toml@0.11.1': {}
 
   '@dprint/win32-arm64@0.66.1':
     optional: true
