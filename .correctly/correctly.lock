@@ -8,12 +8,12 @@
     },
     "https://dprint.dev/schemas/v0.json": {
       "digest": "498dac743cca87c228fbdbaa5d7fa4945d7e445103ca16a9ec5646ee92dddf3f",
-      "discoveredAt": "2026-12-06T02:25:27.361Z",
+      "discoveredAt": "2026-12-06T19:41:36.366Z",
       "packages": {
-        "@dprint/json": "0.28.1",
-        "@dprint/markdown": "0.30.1",
-        "@dprint/oxc": "0.53.1",
-        "@dprint/toml": "0.11.1",
+        "@dprint/json": "0.28.2",
+        "@dprint/markdown": "0.30.2",
+        "@dprint/oxc": "0.54.0",
+        "@dprint/toml": "0.11.2",
         "dprint": "0.66.1",
         "dprint-plugin-malva": "0.16.1",
         "dprint-plugin-markup": "0.28.0",
