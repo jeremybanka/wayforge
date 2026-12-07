@@ -1,0 +1,218 @@
+diff --git a/dist/development/motion.js b/dist/development/motion.js
+--- a/dist/development/motion.js
++++ b/dist/development/motion.js
+@@ -1,4 +1,4 @@
+-import { acquireProjectionNode, animate, cancelFrame, frame, handOffElementState, hover, keyframes, motionValue, press, readStyleValue, styleEffect, visualElementStore } from "motion";
++import { acquireProjectionNode, animate, cancelFrame, frame, hover, keyframes, motionValue, press, readStyleValue, styleEffect, visualElementStore } from "motion";
+ import { O as within, p as onMount, s as fail } from "./core-Bfs7vD0Q.js";
+ import { t as createPresence } from "./presence-B4t2FfHj.js";
+ // src/motion-layout.ts
+@@ -84,17 +84,23 @@
+ 				props.id
+ 			]));
+ 			const [node, detach] = acquireProjectionNode(element);
++			restore(`transform`);
+ 			entry.node = node;
+ 			entry.identity = identity;
+ 			const visual = node.options.visualElement;
+-			const originalProps = visual.getProps();
++			const getProps = visual.getProps;
+ 			const originalValues = { ...node.latestValues };
+ 			let opacity = `1`;
+ 			let visibility = ``;
+ 			let pointerEvents = ``;
+ 			let transform = ``;
+ 			let rendered = ``;
++			let useAuthoredTransform = false;
+ 			const transformTemplate = (_, projected) => `${projected === `none` ? `` : projected} ${transform}`.trim();
++			visual.getProps = () => {
++				const visualProps = getProps.call(visual);
++				return useAuthoredTransform ? { ...visualProps, transformTemplate } : visualProps;
++			};
+ 			entry.captureStyles = () => {
+ 				style.cssText = element.style.cssText;
+ 			};
+@@ -113,13 +119,7 @@
+ 				const width = element.offsetWidth, height = element.offsetHeight;
+ 				entry.size = `${width}:${height}`;
+ 				for (const [key, value] of [[`originX`, parseFloat(origin[0]) / (width || 1)], [`originY`, parseFloat(origin[1]) / (height || 1)]]) if (!visual.values.has(key) && Number.isFinite(value)) node.latestValues[key] = value;
+-				const template = transform && transform !== `none` && !Object.keys(visual.latestValues).some((key) => /^(x|y|scale|rotate|skew)/.test(key)) ? transformTemplate : originalProps.transformTemplate;
+-				if (visual.getProps().transformTemplate !== template) {
+-					const next = { ...visual.getProps() };
+-					if (template) next.transformTemplate = template;
+-					else delete next.transformTemplate;
+-					visual.update(next, null);
+-				}
++				useAuthoredTransform = Boolean(transform) && transform !== `none` && !Object.keys(visual.latestValues).some((key) => /^(x|y|scale|rotate|skew)/.test(key));
+ 			};
+ 			entry.endStyles = () => {
+ 				element.style.cssText = rendered;
+@@ -140,6 +140,7 @@
+ 				} finally {
+ 					node.applyProjectionStyles = applyProjectionStyles;
+ 					visual.projection = void 0;
++					visual.getProps = getProps;
+ 					for (const key of [
+ 						`opacity`,
+ 						`originX`,
+@@ -149,10 +150,7 @@
+ 						else node.latestValues[key] = originalValues[key];
+ 					}
+ 					const retained = !root._dead && !entry.scope._dead && visual.values.size > 0;
+-					if (!retained) {
+-						visual.unmount();
+-						visualElementStore.delete(element);
+-					} else visual.update(originalProps, null);
++					if (!visual.values.size && visualElementStore.get(element) === visual) visualElementStore.delete(element);
+ 					for (const [name, value] of attrs) if (value === null) element.removeAttribute(name);
+ 					else element.setAttribute(name, value);
+ 					for (const name of styleNames) restore(name);
+@@ -450,14 +448,16 @@
+ 	const reduced = () => options.reducedMotion === `always` || options.reducedMotion !== `never` && preference?.matches;
+ 	const read = (key, fallback) => {
+ 		const value = element ? readStyleValue(element, key) : target.read(key);
++		if (element && typeof fallback === `number` && typeof value === `string`) {
++			const number = Number(value);
++			if (value && Number.isFinite(number)) return number;
++		}
+ 		return value === void 0 || value === `` ? typeof fallback === `number` ? key.startsWith(`scale`) || key === `opacity` ? 1 : 0 : fallback : value;
+ 	};
+ 	const bindStyles = () => {
+ 		styles?.();
+ 		if (element) {
+ 			styles = styleEffect([element], Object.fromEntries([...properties].map(([key, property]) => [key, property.values[0]])));
+-			const visual = visualElementStore.get(element);
+-			if (visual) handOffElementState(element, visual);
+ 		}
+ 	};
+ 	const ensure = (key, goal, initial) => {
+@@ -694,13 +694,18 @@
+ 			clearGestures();
+ 			exitHandle?.cancel();
+ 			preference?.removeEventListener(`change`, mediaChanged);
+-			styles?.();
+ 			const visual = element && visualElementStore.get(element);
++			let removedValue = false;
+ 			for (const [key, property] of properties) {
+-				if (visual?.values.get(key) === property.values[0]) visual.removeValue(key);
++				if (visual?.values.get(key) === property.values[0]) {
++					visual.removeValue(key);
++					removedValue = true;
++				}
+ 				property.release();
+ 				if (!element) target.write(key, property.base);
+ 			}
++			styles?.();
++			if (removedValue) visual.flush();
+ 			for (const [key, value] of originalStyles) if (value.value) element.style.setProperty(key, value.value, value.priority);
+ 			else element.style.removeProperty(key);
+ 			properties.clear();
+diff --git a/dist/motion.js b/dist/motion.js
+--- a/dist/motion.js
++++ b/dist/motion.js
+@@ -1,4 +1,4 @@
+-import { acquireProjectionNode, animate, cancelFrame, frame, handOffElementState, hover, keyframes, motionValue, press, readStyleValue, styleEffect, visualElementStore } from "motion";
++import { acquireProjectionNode, animate, cancelFrame, frame, hover, keyframes, motionValue, press, readStyleValue, styleEffect, visualElementStore } from "motion";
+ import { O as within, p as onMount, s as fail } from "./core-DUozu63p.js";
+ import { t as createPresence } from "./presence-qOMbOPpO.js";
+ // src/motion-layout.ts
+@@ -84,17 +84,23 @@
+ 				props.id
+ 			]));
+ 			const [node, detach] = acquireProjectionNode(element);
++			restore(`transform`);
+ 			entry.node = node;
+ 			entry.identity = identity;
+ 			const visual = node.options.visualElement;
+-			const originalProps = visual.getProps();
++			const getProps = visual.getProps;
+ 			const originalValues = { ...node.latestValues };
+ 			let opacity = `1`;
+ 			let visibility = ``;
+ 			let pointerEvents = ``;
+ 			let transform = ``;
+ 			let rendered = ``;
++			let useAuthoredTransform = false;
+ 			const transformTemplate = (_, projected) => `${projected === `none` ? `` : projected} ${transform}`.trim();
++			visual.getProps = () => {
++				const visualProps = getProps.call(visual);
++				return useAuthoredTransform ? { ...visualProps, transformTemplate } : visualProps;
++			};
+ 			entry.captureStyles = () => {
+ 				style.cssText = element.style.cssText;
+ 			};
+@@ -113,13 +119,7 @@
+ 				const width = element.offsetWidth, height = element.offsetHeight;
+ 				entry.size = `${width}:${height}`;
+ 				for (const [key, value] of [[`originX`, parseFloat(origin[0]) / (width || 1)], [`originY`, parseFloat(origin[1]) / (height || 1)]]) if (!visual.values.has(key) && Number.isFinite(value)) node.latestValues[key] = value;
+-				const template = transform && transform !== `none` && !Object.keys(visual.latestValues).some((key) => /^(x|y|scale|rotate|skew)/.test(key)) ? transformTemplate : originalProps.transformTemplate;
+-				if (visual.getProps().transformTemplate !== template) {
+-					const next = { ...visual.getProps() };
+-					if (template) next.transformTemplate = template;
+-					else delete next.transformTemplate;
+-					visual.update(next, null);
+-				}
++				useAuthoredTransform = Boolean(transform) && transform !== `none` && !Object.keys(visual.latestValues).some((key) => /^(x|y|scale|rotate|skew)/.test(key));
+ 			};
+ 			entry.endStyles = () => {
+ 				element.style.cssText = rendered;
+@@ -140,6 +140,7 @@
+ 				} finally {
+ 					node.applyProjectionStyles = applyProjectionStyles;
+ 					visual.projection = void 0;
++					visual.getProps = getProps;
+ 					for (const key of [
+ 						`opacity`,
+ 						`originX`,
+@@ -149,10 +150,7 @@
+ 						else node.latestValues[key] = originalValues[key];
+ 					}
+ 					const retained = !root._dead && !entry.scope._dead && visual.values.size > 0;
+-					if (!retained) {
+-						visual.unmount();
+-						visualElementStore.delete(element);
+-					} else visual.update(originalProps, null);
++					if (!visual.values.size && visualElementStore.get(element) === visual) visualElementStore.delete(element);
+ 					for (const [name, value] of attrs) if (value === null) element.removeAttribute(name);
+ 					else element.setAttribute(name, value);
+ 					for (const name of styleNames) restore(name);
+@@ -450,14 +448,16 @@
+ 	const reduced = () => options.reducedMotion === `always` || options.reducedMotion !== `never` && preference?.matches;
+ 	const read = (key, fallback) => {
+ 		const value = element ? readStyleValue(element, key) : target.read(key);
++		if (element && typeof fallback === `number` && typeof value === `string`) {
++			const number = Number(value);
++			if (value && Number.isFinite(number)) return number;
++		}
+ 		return value === void 0 || value === `` ? typeof fallback === `number` ? key.startsWith(`scale`) || key === `opacity` ? 1 : 0 : fallback : value;
+ 	};
+ 	const bindStyles = () => {
+ 		styles?.();
+ 		if (element) {
+ 			styles = styleEffect([element], Object.fromEntries([...properties].map(([key, property]) => [key, property.values[0]])));
+-			const visual = visualElementStore.get(element);
+-			if (visual) handOffElementState(element, visual);
+ 		}
+ 	};
+ 	const ensure = (key, goal, initial) => {
+@@ -694,13 +694,18 @@
+ 			clearGestures();
+ 			exitHandle?.cancel();
+ 			preference?.removeEventListener(`change`, mediaChanged);
+-			styles?.();
+ 			const visual = element && visualElementStore.get(element);
++			let removedValue = false;
+ 			for (const [key, property] of properties) {
+-				if (visual?.values.get(key) === property.values[0]) visual.removeValue(key);
++				if (visual?.values.get(key) === property.values[0]) {
++					visual.removeValue(key);
++					removedValue = true;
++				}
+ 				property.release();
+ 				if (!element) target.write(key, property.base);
+ 			}
++			styles?.();
++			if (removedValue) visual.flush();
+ 			for (const [key, value] of originalStyles) if (value.value) element.style.setProperty(key, value.value, value.priority);
+ 			else element.style.removeProperty(key);
+ 			properties.clear();
