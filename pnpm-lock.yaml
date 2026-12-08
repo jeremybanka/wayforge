@@ -296,16 +296,13 @@ importers:
         version: 4.0.130(zod@4.6.7)
       '@atom.io/devtools':
         specifier: 0.3.0
-        version: 0.3.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@atom.io/spa@0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        version: 0.3.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       '@atom.io/react':
         specifier: 0.3.0
         version: 0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1)
       '@atom.io/realtime':
         specifier: 0.2.1
-        version: 0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@atom.io/spa@0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
-      '@atom.io/spa':
-        specifier: 0.0.16
-        version: 0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
+        version: 0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
       '@floating-ui/react':
         specifier: 0.27.20
         version: 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -493,7 +490,7 @@ importers:
     dependencies:
       '@atom.io/realtime':
         specifier: 0.2.1
-        version: 0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@atom.io/spa@0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
+        version: 0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
       '@t3-oss/env-core':
         specifier: 0.13.11
         version: 0.13.11(arktype@3.0.4)(typescript@7.0.2)(zod@4.6.7)
@@ -905,36 +902,6 @@ packages:
       socket.io-client:
         optional: true
 
-  '@atom.io/spa@0.0.16':
-    resolution: {integrity: sha512-21wDjb2AhdDOVtAsjqFSK6PgRay2/iI3eh/yg6ZDt91lWjEFawlrJNEAgS1NqcnWzLFTzSvsWVTk47xqU/1pOw==}
-    peerDependencies:
-      '@floating-ui/dom': ^1.8.0
-      '@types/three': ^0.187.0
-      astro: ^7.4.2
-      atom.io: ^0.54.4
-      konva: ^10.9.1
-      motion: ^15.0.0
-      resumability: '>=0.0.2 <=0.0.3'
-      three: ^0.187.0
-      vite: ^8.3.5
-    peerDependenciesMeta:
-      '@floating-ui/dom':
-        optional: true
-      '@types/three':
-        optional: true
-      astro:
-        optional: true
-      konva:
-        optional: true
-      motion:
-        optional: true
-      resumability:
-        optional: true
-      three:
-        optional: true
-      vite:
-        optional: true
-
   '@azure/abort-controller@2.2.0':
     resolution: {integrity: sha512-fNAjWnA/nZ2jz31kxR/AqRaUT8ewHBw/WuBIosK0moMy1C9e5ValbDfFdIxJzVOOYaYkV/b2F1S4H/aHiqfVQg==}
     engines: {node: '>=22.0.0'}
@@ -1139,10 +1106,6 @@ packages:
     engines: {node: '>=22.18.0'}
     peerDependencies:
       correctly: ^0.3.0
-
-  '@csstools/css-tokenizer@4.0.3':
-    resolution: {integrity: sha512-gdkFe/Z4KU1q8Y5S3GYScXGcOnO56dgWwIs5+97Ij1VIKISItOIUlCXUq4VLbdnRclF+SSQ49sLsn3KeV111AA==}
-    engines: {node: '>=20.19.0'}
 
   '@dimforge/rapier3d-compat@0.12.0':
     resolution: {integrity: sha512-uekIGetywIgopfD97oDL5PfeezkFpNhwlzlaEYNOA0N6ghdsOvh/HYjSMek5Q2O1PYvRSDFcqFVJl4r4ZBwOow==}
@@ -1992,9 +1955,6 @@ packages:
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
-
-  '@jridgewell/remapping@2.3.5':
-    resolution: {integrity: sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==}
 
   '@jridgewell/resolve-uri@3.1.2':
     resolution: {integrity: sha512-bRISgCIjP20/tbWSPWMEi54QVPRZExkuD9lJL+UIxUKtwVJA8wW1Trb1jMs1RFXo1CBTNZ/5hpC9QvmKWdopKw==}
@@ -4168,9 +4128,6 @@ packages:
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
-  csstype@3.2.4:
-    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
-
   debounce-fn@6.0.0:
     resolution: {integrity: sha512-rBMW+F2TXryBwB54Q0d8drNEI+TfoS9JpNTAoVpukbWEhjXQq4rySFYLaqXMFXwdv61Zb2OHtj5bviSoimqxRQ==}
     engines: {node: '>=18'}
@@ -4807,9 +4764,6 @@ packages:
   hosted-git-info@4.1.0:
     resolution: {integrity: sha512-kyCuEOWjJqZuDbRHzL8V93NzQhwIB71oFWSyzVo+KPZI+pnQPPxucdkrOZvkLRnrf5URsQM+IJ09Dw29cRALIA==}
     engines: {node: '>=10'}
-
-  html-entities@2.6.0:
-    resolution: {integrity: sha512-kig+rMn/QOVRvr7c86gQ8lWXq+Hkv6CbAH1hLu+RG338StTpE8Z0b44SDVaqVu7HGKf27frdmUYEs9hTUX/cLQ==}
 
   html-escaper@2.0.2:
     resolution: {integrity: sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==}
@@ -6713,7 +6667,7 @@ snapshots:
 
   '@astrojs/compiler@4.0.0': {}
 
-  '@atom.io/devtools@0.3.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@atom.io/spa@0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@atom.io/devtools@0.3.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
       arktype: 3.0.4
       atom.io: 0.54.21
@@ -6724,7 +6678,6 @@ snapshots:
       ws: 8.23.1
     optionalDependencies:
       '@atom.io/react': 0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1)
-      '@atom.io/spa': 0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
       '@types/react': 19.3.3
       react: 19.3.1
     transitivePeerDependencies:
@@ -6751,33 +6704,16 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@atom.io/realtime@0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@atom.io/spa@0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))':
+  '@atom.io/realtime@0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))':
     dependencies:
       atom.io: 0.54.21
     optionalDependencies:
       '@atom.io/react': 0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1)
-      '@atom.io/spa': 0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))
       '@types/react': 19.3.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       socket.io: 4.8.4(supports-color@11.0.0)
       socket.io-client: 4.8.4(supports-color@11.0.0)
-
-  '@atom.io/spa@0.0.16(@floating-ui/dom@1.8.0)(@types/three@0.187.0)(atom.io@0.54.21)(motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1))':
-    dependencies:
-      '@csstools/css-tokenizer': 4.0.3
-      '@jridgewell/remapping': 2.3.5
-      atom.io: 0.54.21
-      csstype: 3.2.4
-      html-entities: 2.6.0
-      magic-string: 1.4.5
-      oxc-parser: 0.161.0
-    optionalDependencies:
-      '@floating-ui/dom': 1.8.0
-      '@types/three': 0.187.0
-      motion: 15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      three: 0.187.0
-      vite: 8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.1)(yaml@2.9.1)
 
   '@azure/abort-controller@2.2.0':
     dependencies:
@@ -7076,8 +7012,6 @@ snapshots:
   '@correctlyjs/schemars@0.0.6(correctly@0.3.3(arktype@2.2.8)(supports-color@11.0.0))':
     dependencies:
       correctly: 0.3.3(arktype@2.2.8)(supports-color@11.0.0)
-
-  '@csstools/css-tokenizer@4.0.3': {}
 
   '@dimforge/rapier3d-compat@0.12.0': {}
 
@@ -7608,11 +7542,6 @@ snapshots:
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
-      '@jridgewell/trace-mapping': 0.3.31
-
-  '@jridgewell/remapping@2.3.5':
-    dependencies:
-      '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
 
   '@jridgewell/resolve-uri@3.1.2': {}
@@ -9336,8 +9265,6 @@ snapshots:
 
   csstype@3.2.3: {}
 
-  csstype@3.2.4: {}
-
   debounce-fn@6.0.0:
     dependencies:
       mimic-function: 5.0.1
@@ -10099,8 +10026,6 @@ snapshots:
   hosted-git-info@4.1.0:
     dependencies:
       lru-cache: 6.0.0
-
-  html-entities@2.6.0: {}
 
   html-escaper@2.0.2: {}
 
