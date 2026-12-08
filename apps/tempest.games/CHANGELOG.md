@@ -1,5 +1,14 @@
 # tempest.games
 
+## 0.3.68
+
+### Patch Changes
+
+- 33fed78: Comline now supports ArkType 3 alongside ArkType 2. Flightdeck, Tempest, and Varmint now use ArkType 3 for runtime validation.
+- 24c6f7d: Upgrade Tempest’s animation runtime to Motion 15 and update Atom.io Devtools to use its bundled SPA runtime. Tempest no longer installs `@atom.io/spa` separately.
+- Updated dependencies [33fed78]
+  - varmint@0.6.5
+
 ## 0.3.67
 
 ### Patch Changes
