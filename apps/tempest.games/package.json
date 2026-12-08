@@ -53,10 +53,9 @@
 	},
 	"dependencies": {
 		"@ai-sdk/openai": "4.0.130",
-		"@atom.io/devtools": "0.2.3",
+		"@atom.io/devtools": "0.3.0",
 		"@atom.io/react": "0.3.0",
 		"@atom.io/realtime": "0.2.1",
-		"@atom.io/spa": "0.0.15",
 		"@floating-ui/react": "0.27.20",
 		"@js-temporal/polyfill": "0.5.1",
 		"@react-spring/three": "10.1.2",

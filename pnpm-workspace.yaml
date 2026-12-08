@@ -27,13 +27,6 @@ verifyDepsBeforeRun: error
 
 overrides:
   rolldown-plugin-dts: 0.30.4
-  # Match the Motion peer range required by the backport below.
-  "@atom.io/spa@0.0.15>motion": ^15.0.0
-
-patchedDependencies:
-  # Remove this backport when Tempest adopts @atom.io/spa 0.0.16 or later.
-  # https://github.com/jeremybanka/atom.io/pull/1896
-  "@atom.io/spa@0.0.15": patches/atom.io-spa-0.0.15.patch
 
 packageExtensions:
   # https://github.com/jeremybanka/atom.io/issues/966
