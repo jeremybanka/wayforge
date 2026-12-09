@@ -36,8 +36,8 @@
       "packages": {}
     },
     "https://www.schemastore.org/pnpm-workspace.json": {
-      "digest": "651c2dc122e2df2f80f95f2def8352d7dfc17fe02b805ef498bdf1c074ec1e45",
-      "discoveredAt": "2026-12-03T22:30:04.383Z",
+      "digest": "14465e0516df610b281920fb3a35ee66c7c6a737d00c354c95325b2375c0ae76",
+      "discoveredAt": "2026-12-08T22:46:30.461Z",
       "packages": {}
     }
   }
