@@ -50,7 +50,7 @@
 		"@types/node": "26.6.11",
 		"eslint": "10.16.0",
 		"json-schema-to-zod": "2.8.1",
-		"tsdown": "0.23.8",
+		"tsdown": "0.23.9",
 		"typescript": "7.0.2",
 		"varmint": "workspace:*",
 		"vitest": "5.1.2",

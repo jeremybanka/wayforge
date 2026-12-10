@@ -45,7 +45,7 @@
 		"galley.md": "0.4.0",
 		"recoverage": "0.1.20",
 		"tonnage": "0.5.2",
-		"tsdown": "0.23.8",
+		"tsdown": "0.23.9",
 		"typescript": "7.0.2",
 		"vite": "8.4.1",
 		"vitest": "5.1.2"
