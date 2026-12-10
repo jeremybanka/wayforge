@@ -320,7 +320,7 @@ importers:
         version: 9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0)
       '@t3-oss/env-core':
         specifier: 0.13.11
-        version: 0.13.11(arktype@3.0.5)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.13.11(arktype@3.0.6)(typescript@7.0.2)(zod@4.6.7)
       '@trpc/client':
         specifier: 11.36.7
         version: 11.36.7(@trpc/server@11.36.7(@types/ws@8.18.1)(next@16.5.0(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)
@@ -331,8 +331,8 @@ importers:
         specifier: 7.1.1
         version: 7.1.1(zod@4.6.7)
       arktype:
-        specifier: 3.0.5
-        version: 3.0.5
+        specifier: 3.0.6
+        version: 3.0.6
       atom.io:
         specifier: 0.54.21
         version: 0.54.21
@@ -423,7 +423,7 @@ importers:
         version: link:../../packages/flightdeck
       lasertag:
         specifier: 0.10.1
-        version: 0.10.1(@types/react@19.3.3)(arktype@3.0.5)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
+        version: 0.10.1(@types/react@19.3.3)(arktype@3.0.6)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -456,8 +456,8 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(vitest@5.1.2)
       arktype:
-        specifier: 3.0.5
-        version: 3.0.5
+        specifier: 3.0.6
+        version: 3.0.6
       breakage:
         specifier: 0.10.3
         version: 0.10.3(supports-color@11.0.0)(zod@4.6.7)
@@ -493,10 +493,10 @@ importers:
         version: 0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
       '@t3-oss/env-core':
         specifier: 0.13.11
-        version: 0.13.11(arktype@3.0.5)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.13.11(arktype@3.0.6)(typescript@7.0.2)(zod@4.6.7)
       arktype:
-        specifier: 3.0.5
-        version: 3.0.5
+        specifier: 3.0.6
+        version: 3.0.6
       atom.io:
         specifier: 0.54.21
         version: 0.54.21
@@ -727,8 +727,8 @@ importers:
   packages/varmint:
     dependencies:
       arktype:
-        specifier: 3.0.5
-        version: 3.0.5
+        specifier: 3.0.6
+        version: 3.0.6
       cachedir:
         specifier: 2.4.0
         version: 2.4.0
@@ -759,13 +759,13 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       galley.md:
         specifier: 0.4.0
-        version: 0.4.0(arktype@3.0.5)(supports-color@11.0.0)(zod@4.6.7)
+        version: 0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7)
       openai:
         specifier: 7.71.0
         version: 7.71.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7)
       tonnage:
         specifier: 0.5.2
-        version: 0.5.2(galley.md@0.4.0(arktype@3.0.5)(supports-color@11.0.0)(zod@4.6.7))
+        version: 0.5.2(galley.md@0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7))
       tsdown:
         specifier: 0.23.9
         version: 0.23.9(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
@@ -3938,8 +3938,8 @@ packages:
     resolution: {integrity: sha512-oPr5Oea7N8ssQ36QxBQ6PSHe7dOhGy+h1ub3AYQea5l/Ej+LSKYRsCn8m+YL4tJDRrwKpJNLWghzrHfLxBeyJw==}
     hasBin: true
 
-  arktype@3.0.5:
-    resolution: {integrity: sha512-AnLCiAfDCSBMyQOkei1Zjd7zjICLjZ/0WVCJPiImuriQbW+l8Rd4sCZrdLxoMugKENH/h7Zlm3/G1s3CKIk4CQ==}
+  arktype@3.0.6:
+    resolution: {integrity: sha512-LQRqvx5U2fatyrH9EPCqtv38UFfWAn83jWb7zBjg7ijVJuOuYMdp/qf3yZjaltHI7mnqf84p1pYOM089yKQr2Q==}
     hasBin: true
 
   assertion-error@2.0.1:
@@ -8466,9 +8466,9 @@ snapshots:
       typescript: 7.0.2
       zod: 4.6.7
 
-  '@t3-oss/env-core@0.13.11(arktype@3.0.5)(typescript@7.0.2)(zod@4.6.7)':
+  '@t3-oss/env-core@0.13.11(arktype@3.0.6)(typescript@7.0.2)(zod@4.6.7)':
     optionalDependencies:
-      arktype: 3.0.5
+      arktype: 3.0.6
       typescript: 7.0.2
       zod: 4.6.7
 
@@ -9116,7 +9116,7 @@ snapshots:
 
   arktype@3.0.4: {}
 
-  arktype@3.0.5: {}
+  arktype@3.0.6: {}
 
   assertion-error@2.0.1: {}
 
@@ -9312,12 +9312,12 @@ snapshots:
       arktype: 3.0.4
       zod: 4.6.7
 
-  comline@0.9.3(arktype@3.0.5)(zod@4.6.7):
+  comline@0.9.3(arktype@3.0.6)(zod@4.6.7):
     dependencies:
       '@standard-schema/spec': 1.1.0
       treetrunks: 0.1.13
     optionalDependencies:
-      arktype: 3.0.5
+      arktype: 3.0.6
       zod: 4.6.7
 
   comline@0.9.4(arktype@2.2.8)(zod@4.6.7):
@@ -9328,12 +9328,12 @@ snapshots:
       arktype: 2.2.8
       zod: 4.6.7
 
-  comline@0.9.4(arktype@3.0.5)(zod@4.6.7):
+  comline@0.9.4(arktype@3.0.6)(zod@4.6.7):
     dependencies:
       '@standard-schema/spec': 1.1.0
       treetrunks: 0.1.13
     optionalDependencies:
-      arktype: 3.0.5
+      arktype: 3.0.6
       zod: 4.6.7
 
   comma-separated-tokens@2.0.3: {}
@@ -9990,7 +9990,7 @@ snapshots:
       - supports-color
       - zod
 
-  galley.md@0.4.0(arktype@3.0.5)(supports-color@11.0.0)(zod@4.6.7):
+  galley.md@0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7):
     dependencies:
       '@babel/parser': 8.1.5
       '@dprint/formatter': 0.6.0
@@ -9999,7 +9999,7 @@ snapshots:
       '@types/mdast': 4.0.4
       '@types/react': 19.3.3
       '@vscode/vsce': 4.1.1(supports-color@11.0.0)
-      comline: 0.9.4(arktype@3.0.5)(zod@4.6.7)
+      comline: 0.9.4(arktype@3.0.6)(zod@4.6.7)
       diff: 9.0.0
       esbuild: 0.28.2
       hast-util-phrasing: 3.0.1
@@ -10424,12 +10424,12 @@ snapshots:
       - happy-dom
       - supports-color
 
-  lasertag@0.10.1(@types/react@19.3.3)(arktype@3.0.5)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0):
+  lasertag@0.10.1(@types/react@19.3.3)(arktype@3.0.6)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0):
     dependencies:
       '@astrojs/compiler': 4.0.0
       '@vscode/vsce': 4.1.1(supports-color@11.0.0)
       atom.io: 0.54.16
-      comline: 0.9.3(arktype@3.0.5)(zod@4.6.7)
+      comline: 0.9.3(arktype@3.0.6)(zod@4.6.7)
       rolldown: 1.3.4
       takua: 0.2.3
       tinyglobby: 0.2.17
@@ -11944,10 +11944,10 @@ snapshots:
       esbuild: 0.28.2
       galley.md: 0.4.0(arktype@2.2.8)(supports-color@11.0.0)(zod@4.6.7)
 
-  tonnage@0.5.2(galley.md@0.4.0(arktype@3.0.5)(supports-color@11.0.0)(zod@4.6.7)):
+  tonnage@0.5.2(galley.md@0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7)):
     dependencies:
       esbuild: 0.28.2
-      galley.md: 0.4.0(arktype@3.0.5)(supports-color@11.0.0)(zod@4.6.7)
+      galley.md: 0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7)
 
   tree-kill@1.2.2: {}
 
