@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  rolldown-plugin-dts: 0.30.5
+  rolldown-plugin-dts: 0.31.0
 
 packageExtensionsChecksum: sha256-jaoLxUfTpq1nu1CZdQKict2G0zThsuvts5UNPl3yM1w=
 
@@ -472,7 +472,7 @@ importers:
         version: 0.1.20(supports-color@11.0.0)(typescript@7.0.2)(zod@4.6.7)
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -524,7 +524,7 @@ importers:
         version: 2.8.1
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -549,7 +549,7 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -570,7 +570,7 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -588,7 +588,7 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -610,7 +610,7 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -631,7 +631,7 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -649,7 +649,7 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -682,7 +682,7 @@ importers:
         version: 0.5.2(galley.md@0.4.0(arktype@2.2.8)(supports-color@11.0.0)(zod@4.6.7))
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -719,7 +719,7 @@ importers:
         version: 0.5.2(galley.md@0.4.0(arktype@2.2.8)(supports-color@11.0.0)(zod@4.6.7))
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@6.0.3)
+        version: 0.23.10(tsx@4.22.1)(typescript@6.0.3)
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -768,7 +768,7 @@ importers:
         version: 0.5.2(galley.md@0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7))
       tsdown:
         specifier: 0.23.10
-        version: 0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2)
+        version: 0.23.10(tsx@4.22.1)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -4532,16 +4532,6 @@ packages:
       sqlite3:
         optional: true
 
-  dts-resolver@3.0.0:
-    resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
-    engines: {node: ^22.18.0 || >=24.0.0}
-    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
-    peerDependencies:
-      oxc-resolver: '>=11.0.0'
-    peerDependenciesMeta:
-      oxc-resolver:
-        optional: true
-
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
     engines: {node: '>= 0.4'}
@@ -6040,15 +6030,15 @@ packages:
     resolution: {integrity: sha512-g6QUff04oZpHs0eG5p83rFLhHeV00ug/Yf9nZM6fLeUrPguBTkTQOdpAWWspMh55TZfVQDPaN3NQJfbVRAxdIw==}
     engines: {iojs: '>=1.0.0', node: '>=0.10.0'}
 
-  rolldown-plugin-dts@0.30.5:
-    resolution: {integrity: sha512-mG66KL/fHhHhzBjRgz7Qu15KIT+7jUpUAd3Mk0bGFNVAmQGjwXFTGgk1VmHXM/MnOiAkL6PdFuOV8cKj3Qy4zw==}
+  rolldown-plugin-dts@0.31.0:
+    resolution: {integrity: sha512-SPVqnLmdRYVGBoKzMR2wr6sKGW5b5Ykt7tzWCzfypucTu2p8iAK0n3xZnIwdU89tF0qyX0UIUBmqz4cVAjHVOw==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     peerDependencies:
       '@volar/typescript': ~2.4.0
       '@vue/language-core': ^3.2.0
-      rolldown: ^1.2.0
+      rolldown: ^1.5.0
       tsrs: '*'
-      typescript: ^5.0.0 || ^6.0.0 || ~7.0.0 || ~7.1.0-0
+      typescript: ^5.0.0 || ^6.0.0 || ~7.0.0 || ~7.1.0-0 || ~7.1.1-0
       vue-tsc: ^3.2.0
     peerDependenciesMeta:
       '@volar/typescript':
@@ -9729,10 +9719,6 @@ snapshots:
       bun-types: 1.4.5
       postgres: 4.3.0
 
-  dts-resolver@3.0.0(oxc-resolver@11.25.0):
-    optionalDependencies:
-      oxc-resolver: 11.25.0
-
   dunder-proto@1.0.1:
     dependencies:
       call-bind-apply-helpers: 1.0.2
@@ -11753,9 +11739,8 @@ snapshots:
 
   reusify@1.1.0: {}
 
-  rolldown-plugin-dts@0.30.5(oxc-resolver@11.25.0)(rolldown@1.5.0)(typescript@6.0.3):
+  rolldown-plugin-dts@0.31.0(rolldown@1.5.0)(typescript@6.0.3):
     dependencies:
-      dts-resolver: 3.0.0(oxc-resolver@11.25.0)
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
       rolldown: 1.5.0
@@ -11764,11 +11749,9 @@ snapshots:
       typescript: 6.0.3
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
-      - oxc-resolver
 
-  rolldown-plugin-dts@0.30.5(oxc-resolver@11.25.0)(rolldown@1.5.0)(typescript@7.0.2):
+  rolldown-plugin-dts@0.31.0(rolldown@1.5.0)(typescript@7.0.2):
     dependencies:
-      dts-resolver: 3.0.0(oxc-resolver@11.25.0)
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
       rolldown: 1.5.0
@@ -11777,7 +11760,6 @@ snapshots:
       typescript: 7.0.2
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
-      - oxc-resolver
 
   rolldown@1.2.15:
     dependencies:
@@ -12217,7 +12199,7 @@ snapshots:
       minimist: 1.2.8
       strip-bom: 3.0.0
 
-  tsdown@0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@6.0.3):
+  tsdown@0.23.10(tsx@4.22.1)(typescript@6.0.3):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -12227,7 +12209,7 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       rolldown: 1.5.0
-      rolldown-plugin-dts: 0.30.5(oxc-resolver@11.25.0)(rolldown@1.5.0)(typescript@6.0.3)
+      rolldown-plugin-dts: 0.31.0(rolldown@1.5.0)(typescript@6.0.3)
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyps: 0.5.2
@@ -12240,11 +12222,10 @@ snapshots:
       - '@volar/typescript'
       - '@vue/language-core'
       - '@yuku-toolchain/wasm'
-      - oxc-resolver
       - tsrs
       - vue-tsc
 
-  tsdown@0.23.10(oxc-resolver@11.25.0)(tsx@4.22.1)(typescript@7.0.2):
+  tsdown@0.23.10(tsx@4.22.1)(typescript@7.0.2):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -12254,7 +12235,7 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       rolldown: 1.5.0
-      rolldown-plugin-dts: 0.30.5(oxc-resolver@11.25.0)(rolldown@1.5.0)(typescript@7.0.2)
+      rolldown-plugin-dts: 0.31.0(rolldown@1.5.0)(typescript@7.0.2)
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyps: 0.5.2
@@ -12267,7 +12248,6 @@ snapshots:
       - '@volar/typescript'
       - '@vue/language-core'
       - '@yuku-toolchain/wasm'
-      - oxc-resolver
       - tsrs
       - vue-tsc
 
