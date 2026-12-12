@@ -193,8 +193,8 @@ importers:
   .:
     devDependencies:
       '@atom.io/eslint-plugin':
-        specifier: 0.1.3
-        version: 0.1.3(@typescript-eslint/parser@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0))(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
+        specifier: 0.2.0
+        version: 0.2.0(@typescript-eslint/parser@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0))(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
       '@changesets/cli':
         specifier: 3.1.0
         version: 3.1.0
@@ -296,13 +296,13 @@ importers:
         version: 4.0.133(zod@4.6.7)
       '@atom.io/devtools':
         specifier: 0.3.0
-        version: 0.3.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        version: 0.3.0(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       '@atom.io/react':
-        specifier: 0.3.0
-        version: 0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1)
+        specifier: 0.3.1
+        version: 0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
       '@atom.io/realtime':
         specifier: 0.2.1
-        version: 0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
+        version: 0.2.1(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
       '@floating-ui/react':
         specifier: 0.27.20
         version: 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -334,8 +334,8 @@ importers:
         specifier: 3.0.6
         version: 3.0.6
       atom.io:
-        specifier: 0.54.21
-        version: 0.54.21
+        specifier: 0.54.22
+        version: 0.54.22
       cron:
         specifier: 4.4.2
         version: 4.4.2
@@ -490,7 +490,7 @@ importers:
     dependencies:
       '@atom.io/realtime':
         specifier: 0.2.1
-        version: 0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
+        version: 0.2.1(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
       '@t3-oss/env-core':
         specifier: 0.13.11
         version: 0.13.11(arktype@3.0.6)(typescript@7.0.2)(zod@4.6.7)
@@ -498,8 +498,8 @@ importers:
         specifier: 3.0.6
         version: 3.0.6
       atom.io:
-        specifier: 0.54.21
-        version: 0.54.21
+        specifier: 0.54.22
+        version: 0.54.22
       comline:
         specifier: workspace:*
         version: link:../comline
@@ -602,8 +602,8 @@ importers:
   packages/rel8:
     dependencies:
       atom.io:
-        specifier: 0.54.21
-        version: 0.54.21
+        specifier: 0.54.22
+        version: 0.54.22
     devDependencies:
       eslint:
         specifier: 10.16.0
@@ -752,8 +752,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       atom.io:
-        specifier: 0.54.21
-        version: 0.54.21
+        specifier: 0.54.22
+        version: 0.54.22
       eslint:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
@@ -837,15 +837,15 @@ packages:
       react:
         optional: true
 
-  '@atom.io/eslint-plugin@0.1.3':
-    resolution: {integrity: sha512-HzR25mIaJtod8jxnZAg1IYUfuycjKANPrvNN6RdM178h4zmQe8RU5e6iOlIE/em/xYNgsPLgt18uQ5/M6nXcVg==}
+  '@atom.io/eslint-plugin@0.2.0':
+    resolution: {integrity: sha512-y2aGvtnGDL3rvwz4IP1Dk4L0sH5HvlY2oG8SGVLwpMWC9vnttuTWKDOrI3/0oTFxwIlwBqeNr55cY3Z4hR1gIg==}
     peerDependencies:
       '@typescript-eslint/parser': ^8.0.0
       eslint: ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@atom.io/react@0.3.0':
-    resolution: {integrity: sha512-Myp5SMawuKNkWRxWguefKDRV43D6EaU53GuW9q/qqPhUP4QQM39HhYtxMEiVXfX2LMtTN2H+YQGdfTIqSilfWQ==}
+  '@atom.io/react@0.3.1':
+    resolution: {integrity: sha512-lfBHv4sh0zeapF29v2krl7IPD0Wda+4U4WDFc51QINYNRT5DbwZrBFFTCTNiOW9s0NW5LwJTM2EX7RLKRE6KUQ==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
       atom.io: ^0.53.3 || ^0.54.0
@@ -3420,31 +3420,15 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/project-service@8.73.0':
-    resolution: {integrity: sha512-/pEf8Rc4Mjk+qJnY0uO1+Gadeal8uv50xpuic+srG2vIVatA0XxvWMUeMtFvs6OCHqftiQ7/+qH4aehG5stzIA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/project-service@8.75.0':
     resolution: {integrity: sha512-3D9zcinMobQCS9X/hdSJORXEgdzG57172peZak1I3bJiHQaZqBFyhDWdf+oUUcnOtytrL/vCZGUqGF40QsfEIQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/scope-manager@8.73.0':
-    resolution: {integrity: sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
   '@typescript-eslint/scope-manager@8.75.0':
     resolution: {integrity: sha512-c3F79eSLeoPUA1fHaazW9yaGGWms685tI776J97YYaQhcf+k5FggeOeQdc8TAkXixsSOMSbwFkCzCG21Dc/xeg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/tsconfig-utils@8.73.0':
-    resolution: {integrity: sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
 
   '@typescript-eslint/tsconfig-utils@8.75.0':
     resolution: {integrity: sha512-e5qNxB9FM2WS11K68FG6wG8IOqu7chP+UF8a9iRE3qqUCn3xyJfTYtwV9UGkkjeYnIfRRhEKgAKLUuEJw/Wb5A==}
@@ -3452,23 +3436,9 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/types@8.73.0':
-    resolution: {integrity: sha512-O/1ytYzflF16QDKXx4/qOXg1IuZp+n7hr9t+S0nv7N/2Tl8rJiNCshztV1gcSUvHbPtoX3+zmNbtSAyVbzxVfw==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
   '@typescript-eslint/types@8.75.0':
     resolution: {integrity: sha512-bDZr54iF5Mv8+sgb4bMmR/mnEDW2MC8Ge0ZtCTWyHNOtNgYWrV4QzJsw6/pTXmpduX6TSKKExuX/ylh4rFIePg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/typescript-estree@8.73.0':
-    resolution: {integrity: sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
-      typescript: '>=4.8.4 <6.1.0'
-    peerDependenciesMeta:
-      '@typescript/native':
-        optional: true
 
   '@typescript-eslint/typescript-estree@8.75.0':
     resolution: {integrity: sha512-/YV664D7yeU8cQDrEFZTBJQYJVHcCBS1KF5SvpxBdrLlSxC1Y/UYFZ63sg5EvsKa4ttmyVtWJ6esDn0oiShwiw==}
@@ -3480,23 +3450,12 @@ packages:
       '@typescript/native':
         optional: true
 
-  '@typescript-eslint/utils@8.73.0':
-    resolution: {integrity: sha512-j2SVJJvVkXdUL0WcEzo4vEH1mO1vIi8KlVukcYA2MgMZvYN2LlZR4PmsW+GTSxSW24j6Q/EP7+MOifLtg5hmsA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/utils@8.75.0':
     resolution: {integrity: sha512-VEYPv7w9qaqhXWmrueSMdKvlMUyPKYzXuIaJNQsns/l/fcS/2mZ3RmL1RyW9fnO3Q+odgu7SF/Qv1idQigaAlQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/visitor-keys@8.73.0':
-    resolution: {integrity: sha512-k4lsFVpRZICbltkIEEH4hZRkwXkqDF1GHBpClKQOHQY+RkoZAAuyc1ci3I6p+CB6v3U4jaHIUshc4RzzQXZWLg==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/visitor-keys@8.75.0':
     resolution: {integrity: sha512-uuz/zMKujKQzgU4k5ehS/H85l1tWgRq6W4Lk2YsQqPeNwM4YuiP1ri/jlhow3UZvGOdbVuphzKLojMml5YTEJQ==}
@@ -4065,8 +4024,8 @@ packages:
       happy-dom:
         optional: true
 
-  atom.io@0.54.21:
-    resolution: {integrity: sha512-KQYK57aFU34GAnijbfRyYnGUeG6LY9UeYaPTVKeCu+C1l0UnPayE8Rh/2Ug5rKJ67ZqY7EIkgG8aUbJb1tW0vw==}
+  atom.io@0.54.22:
+    resolution: {integrity: sha512-zmKdBsz7E4bTPt47A5b09JUFltvcasFKGgdYrSxYaI5DcKH6BrQ3VIZxRtDQtDodB522X6H3ywwoHlqirfb02Q==}
     peerDependencies:
       happy-dom: '>=17.4.4'
     peerDependenciesMeta:
@@ -6900,17 +6859,17 @@ snapshots:
 
   '@astrojs/compiler@4.0.0': {}
 
-  '@atom.io/devtools@0.3.0(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@atom.io/devtools@0.3.0(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
       arktype: 3.0.4
-      atom.io: 0.54.21
+      atom.io: 0.54.22
       comline: 0.9.3(arktype@3.0.4)(zod@4.6.7)
       devalue: 6.0.4
       motion: 15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three: 0.187.0
       ws: 8.23.1
     optionalDependencies:
-      '@atom.io/react': 0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1)
+      '@atom.io/react': 0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
       '@types/react': 19.3.3
       react: 19.3.1
     transitivePeerDependencies:
@@ -6920,28 +6879,28 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@atom.io/eslint-plugin@0.1.3(@typescript-eslint/parser@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0))(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)':
+  '@atom.io/eslint-plugin@0.2.0(@typescript-eslint/parser@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0))(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)':
     dependencies:
       '@typescript-eslint/parser': 8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
-      '@typescript-eslint/utils': 8.73.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
+      '@typescript-eslint/utils': 8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)
       eslint: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       typescript: '@typescript/typescript6@6.0.2'
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
 
-  '@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1)':
+  '@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)':
     dependencies:
-      atom.io: 0.54.21
+      atom.io: 0.54.22
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@atom.io/realtime@0.2.1(@atom.io/react@0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))':
+  '@atom.io/realtime@0.2.1(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))':
     dependencies:
-      atom.io: 0.54.21
+      atom.io: 0.54.22
     optionalDependencies:
-      '@atom.io/react': 0.3.0(@types/react@19.3.3)(atom.io@0.54.21)(react@19.3.1)
+      '@atom.io/react': 0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
       '@types/react': 19.3.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8785,15 +8744,6 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@typescript-eslint/project-service@8.73.0(@typescript/typescript6@6.0.2)(supports-color@11.0.0)':
-    dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.73.0(@typescript/typescript6@6.0.2)
-      '@typescript-eslint/types': 8.73.0
-      debug: 4.4.3(supports-color@11.0.0)
-      typescript: '@typescript/typescript6@6.0.2'
-    transitivePeerDependencies:
-      - supports-color
-
   '@typescript-eslint/project-service@8.75.0(@typescript/typescript6@6.0.2)(supports-color@11.0.0)':
     dependencies:
       '@typescript-eslint/tsconfig-utils': 8.75.0(@typescript/typescript6@6.0.2)
@@ -8803,42 +8753,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/scope-manager@8.73.0':
-    dependencies:
-      '@typescript-eslint/types': 8.73.0
-      '@typescript-eslint/visitor-keys': 8.73.0
-
   '@typescript-eslint/scope-manager@8.75.0':
     dependencies:
       '@typescript-eslint/types': 8.75.0
       '@typescript-eslint/visitor-keys': 8.75.0
 
-  '@typescript-eslint/tsconfig-utils@8.73.0(@typescript/typescript6@6.0.2)':
-    dependencies:
-      typescript: '@typescript/typescript6@6.0.2'
-
   '@typescript-eslint/tsconfig-utils@8.75.0(@typescript/typescript6@6.0.2)':
     dependencies:
       typescript: '@typescript/typescript6@6.0.2'
 
-  '@typescript-eslint/types@8.73.0': {}
-
   '@typescript-eslint/types@8.75.0': {}
-
-  '@typescript-eslint/typescript-estree@8.73.0(@typescript/typescript6@6.0.2)(supports-color@11.0.0)':
-    dependencies:
-      '@typescript-eslint/project-service': 8.73.0(@typescript/typescript6@6.0.2)(supports-color@11.0.0)
-      '@typescript-eslint/tsconfig-utils': 8.73.0(@typescript/typescript6@6.0.2)
-      '@typescript-eslint/types': 8.73.0
-      '@typescript-eslint/visitor-keys': 8.73.0
-      debug: 4.4.3(supports-color@11.0.0)
-      minimatch: 11.0.10
-      semver: 7.8.6
-      tinyglobby: 0.2.17
-      ts-api-utils: 2.5.0(@typescript/typescript6@6.0.2)
-      typescript: '@typescript/typescript6@6.0.2'
-    transitivePeerDependencies:
-      - supports-color
 
   '@typescript-eslint/typescript-estree@8.75.0(@typescript/typescript6@6.0.2)(supports-color@11.0.0)':
     dependencies:
@@ -8855,18 +8779,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.73.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)':
-    dependencies:
-      '@eslint-community/eslint-utils': 4.9.1(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))
-      '@typescript-eslint/scope-manager': 8.73.0
-      '@typescript-eslint/types': 8.73.0
-      '@typescript-eslint/typescript-estree': 8.73.0(@typescript/typescript6@6.0.2)(supports-color@11.0.0)
-      eslint: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
-      typescript: '@typescript/typescript6@6.0.2'
-    transitivePeerDependencies:
-      - '@typescript/native'
-      - supports-color
-
   '@typescript-eslint/utils@8.75.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))
@@ -8878,11 +8790,6 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
-
-  '@typescript-eslint/visitor-keys@8.73.0':
-    dependencies:
-      '@typescript-eslint/types': 8.73.0
-      eslint-visitor-keys: 5.0.1
 
   '@typescript-eslint/visitor-keys@8.75.0':
     dependencies:
@@ -9313,7 +9220,7 @@ snapshots:
 
   atom.io@0.54.16: {}
 
-  atom.io@0.54.21: {}
+  atom.io@0.54.22: {}
 
   atomically@2.1.1:
     dependencies:
