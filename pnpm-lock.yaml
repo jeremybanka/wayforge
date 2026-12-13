@@ -295,14 +295,14 @@ importers:
         specifier: 4.0.134
         version: 4.0.134(zod@4.6.7)
       '@atom.io/devtools':
-        specifier: 0.3.0
-        version: 0.3.0(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        specifier: 0.4.0
+        version: 0.4.0(@atom.io/react@0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       '@atom.io/react':
-        specifier: 0.3.1
-        version: 0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
+        specifier: 0.4.0
+        version: 0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
       '@atom.io/realtime':
-        specifier: 0.2.1
-        version: 0.2.1(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
+        specifier: 0.2.2
+        version: 0.2.2(@atom.io/react@0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
       '@floating-ui/react':
         specifier: 0.27.20
         version: 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -489,8 +489,8 @@ importers:
   packages/flightdeck:
     dependencies:
       '@atom.io/realtime':
-        specifier: 0.2.1
-        version: 0.2.1(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
+        specifier: 0.2.2
+        version: 0.2.2(@atom.io/react@0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))
       '@t3-oss/env-core':
         specifier: 0.13.11
         version: 0.13.11(arktype@3.0.6)(typescript@7.0.2)(zod@4.6.7)
@@ -762,7 +762,7 @@ importers:
         version: 0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7)
       openai:
         specifier: 7.74.0
-        version: 7.74.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7)
+        version: 7.74.0(undici@6.28.1)(ws@8.23.2)(zod@4.6.7)
       tonnage:
         specifier: 0.5.2
         version: 0.5.2(galley.md@0.4.0(arktype@3.0.6)(supports-color@11.0.0)(zod@4.6.7))
@@ -818,11 +818,11 @@ packages:
   '@astrojs/compiler@4.0.0':
     resolution: {integrity: sha512-eouss7G8ygdZqHuke033VMcVw5HTZUu+PXd/h06DGDUg/jt5btPYPqh66ENWw/mU78rBrf/oeC4oqoBwMtDMNA==}
 
-  '@atom.io/devtools@0.3.0':
-    resolution: {integrity: sha512-XsHOcWxUAC+nrBgH7bRRrhdiMk7PV1rWOfS8FKY0naEcNXx4ioOp5TC0AYPRiGZe9OwMlaZ4NC91+u43sEk74g==}
+  '@atom.io/devtools@0.4.0':
+    resolution: {integrity: sha512-EjwzeFR/vbp+XLAPhBn2denTFuCvVIPwhZdpPJutqWXNAmQqNgV83v0v9G50UsvHWJZjJyJsH2pPJBCGmyEiRQ==}
     hasBin: true
     peerDependencies:
-      '@atom.io/react': ^0.2.1 || ^0.3.0
+      '@atom.io/react': ^0.4.0
       '@atom.io/spa': '>=0.0.10 <0.1.0'
       '@types/react': ^18.0.0 || ^19.0.0
       atom.io: ^0.54.14
@@ -844,20 +844,20 @@ packages:
       eslint: ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@atom.io/react@0.3.1':
-    resolution: {integrity: sha512-lfBHv4sh0zeapF29v2krl7IPD0Wda+4U4WDFc51QINYNRT5DbwZrBFFTCTNiOW9s0NW5LwJTM2EX7RLKRE6KUQ==}
+  '@atom.io/react@0.4.0':
+    resolution: {integrity: sha512-RFs5NmhE9zfx9YzEcYnI7slrajYN08oC+4ojS1TkbEbKII/jRC1oP1zJf58yn5oiC5YRjYPKK6GyBf+ZJuGtqg==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
-      atom.io: ^0.53.3 || ^0.54.0
+      atom.io: ^0.54.0
       react: ^18.0.0 || ^19.0.0
     peerDependenciesMeta:
       '@types/react':
         optional: true
 
-  '@atom.io/realtime@0.2.1':
-    resolution: {integrity: sha512-zU0wkfWTN6OE7o65htSUEeIyfHRK2wpeEsIJchLkcINbA3lIVWXTHV29HXWQ+lMhDKHxoZ6/D6BRPYY0BU0YgQ==}
+  '@atom.io/realtime@0.2.2':
+    resolution: {integrity: sha512-57pHXHAti0HzcGs3EKhLecHDCQ5qUHa04Z6gj3kgH4+FkZcosYkNA7tsvyoP093Vf336rHyOOIYOlAW3D7zh0g==}
     peerDependencies:
-      '@atom.io/react': ^0.3.0
+      '@atom.io/react': ^0.3.0 || ^0.4.0
       '@atom.io/spa': '>=0.0.12 <0.1.0'
       '@lexical/react': '>=0.49.0'
       '@lexical/selection': '>=0.49.0'
@@ -4774,20 +4774,6 @@ packages:
     engines: {node: ^20.12.0 || >=22}
     hasBin: true
 
-  framer-motion@15.0.1:
-    resolution: {integrity: sha512-lYgjjb9z1kC9HqPf7XXNn8P2XMwONFHOVDR9leT8pFxMi5D2Lu0mGpe2FH8GAz+7vS35zS8GS+IK/+/QOoDcQA==}
-    peerDependencies:
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-      remix: ^3.1.0
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
-      remix:
-        optional: true
-
   framer-motion@15.0.2:
     resolution: {integrity: sha512-/yY8W6Fkgno4UreORp3I/DzVa2IBCjMWEZ4/c0QdYApKpsBaVY1eRRVbLMh1DviJsZvl/hCDCkrjMGXec2dgsw==}
     peerDependencies:
@@ -5567,28 +5553,11 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  motion-dom@15.0.1:
-    resolution: {integrity: sha512-0hO6D4NzfT7MJ685nEFcpQddbHFS64Xm2J1XDx1FEZw2C7mZYU9aF8mltz8l9manRl0bGEaYELP5/3WuCORK1A==}
-
   motion-dom@15.0.2:
     resolution: {integrity: sha512-fFpgpfgrANJ7Xp+MY7USe//PCHPXMsWOq7udKFP0qhNLsv8+r/vTm3qTMQZL5NWKNtxBltDUNvIA2UZMFCql9g==}
 
   motion-utils@15.0.0:
     resolution: {integrity: sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==}
-
-  motion@15.0.1:
-    resolution: {integrity: sha512-/pv+uvNuh5yErkctnrhVTdTi4FBkCR6KCJvPQSda45OneXYigpHygIQVqvzL13tVIAnAMiLEwVtOXhce68xuuA==}
-    peerDependencies:
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-      remix: ^3.1.0
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
-      remix:
-        optional: true
 
   motion@15.0.2:
     resolution: {integrity: sha512-rMvRwalAK0f36b/6QJKeGQIPTJrkqt54+Nf2bXsxouavWMt7T+bRvWe7k43do1S+GXYWINNHkOuAUGRNXF5fhg==}
@@ -6690,8 +6659,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.2:
+    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -6852,17 +6821,17 @@ snapshots:
 
   '@astrojs/compiler@4.0.0': {}
 
-  '@atom.io/devtools@0.3.0(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@atom.io/devtools@0.4.0(@atom.io/react@0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
-      arktype: 3.0.4
+      arktype: 3.0.6
       atom.io: 0.54.22
-      comline: 0.9.3(arktype@3.0.4)(zod@4.6.7)
+      comline: 0.9.4(arktype@3.0.6)(zod@4.6.7)
       devalue: 6.0.4
-      motion: 15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      motion: 15.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three: 0.187.0
-      ws: 8.23.1
+      ws: 8.23.2
     optionalDependencies:
-      '@atom.io/react': 0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
+      '@atom.io/react': 0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
       '@types/react': 19.3.3
       react: 19.3.1
     transitivePeerDependencies:
@@ -6882,18 +6851,18 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)':
+  '@atom.io/react@0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)':
     dependencies:
       atom.io: 0.54.22
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@atom.io/realtime@0.2.1(@atom.io/react@0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))':
+  '@atom.io/realtime@0.2.2(@atom.io/react@0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1))(@types/react@19.3.3)(atom.io@0.54.22)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(socket.io-client@4.8.4(supports-color@11.0.0))(socket.io@4.8.4(supports-color@11.0.0))':
     dependencies:
       atom.io: 0.54.22
     optionalDependencies:
-      '@atom.io/react': 0.3.1(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
+      '@atom.io/react': 0.4.0(@types/react@19.3.3)(atom.io@0.54.22)(react@19.3.1)
       '@types/react': 19.3.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -10008,14 +9977,6 @@ snapshots:
     transitivePeerDependencies:
       - '@clack/prompts'
 
-  framer-motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
-    dependencies:
-      motion-dom: 15.0.1
-      motion-utils: 15.0.0
-    optionalDependencies:
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
   framer-motion@15.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       motion-dom: 15.0.2
@@ -11149,22 +11110,11 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  motion-dom@15.0.1:
-    dependencies:
-      motion-utils: 15.0.0
-
   motion-dom@15.0.2:
     dependencies:
       motion-utils: 15.0.0
 
   motion-utils@15.0.0: {}
-
-  motion@15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
-    dependencies:
-      framer-motion: 15.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-    optionalDependencies:
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
 
   motion@15.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -11253,10 +11203,10 @@ snapshots:
       is-inside-container: 1.0.0
       wsl-utils: 0.1.0
 
-  openai@7.74.0(undici@6.28.1)(ws@8.23.1)(zod@4.6.7):
+  openai@7.74.0(undici@6.28.1)(ws@8.23.2)(zod@4.6.7):
     optionalDependencies:
       undici: 6.28.1
-      ws: 8.23.1
+      ws: 8.23.2
       zod: 4.6.7
 
   optionator@0.9.4:
@@ -12464,7 +12414,7 @@ snapshots:
 
   ws@8.18.3: {}
 
-  ws@8.23.1: {}
+  ws@8.23.2: {}
 
   wsl-utils@0.1.0:
     dependencies:
