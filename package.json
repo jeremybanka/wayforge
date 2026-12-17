@@ -67,7 +67,7 @@
 		"eslint-plugin-simple-import-sort": "14.0.0",
 		"flightdeck": "workspace:*",
 		"jiti": "2.7.0",
-		"knip": "6.56.0",
+		"knip": "6.56.2",
 		"lasertag": "0.10.1",
 		"oxlint": "1.98.0",
 		"oxlint-tsgolint": "7.0.2009",
