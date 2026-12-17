@@ -51,7 +51,7 @@
 		"@dotenvx/dotenvx": "2.38.2",
 		"@dprint/json": "0.28.3",
 		"@dprint/markdown": "0.31.1",
-		"@dprint/oxc": "0.55.0",
+		"@dprint/oxc": "0.56.0",
 		"@dprint/toml": "0.11.3",
 		"@typescript-eslint/parser": "8.76.0",
 		"@typescript-eslint/utils": "8.76.0",
