@@ -25,6 +25,16 @@
 	],
 	"packageRules": [
 		{
+			"description": "Exempt Node runtime releases from the release-age wait",
+			"matchDatasources": ["node-version"],
+			"minimumReleaseAge": null
+		},
+		{
+			"description": "Exempt Bun runtime releases from the release-age wait",
+			"matchPackageNames": ["bun", "oven-sh/bun"],
+			"minimumReleaseAge": null
+		},
+		{
 			"groupName": "atom.io",
 			"matchPackageNames": ["atom.io", "@atom.io/*"],
 			"separateMajorMinor": false,
