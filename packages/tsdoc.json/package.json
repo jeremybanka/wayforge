@@ -54,7 +54,7 @@
 		"eslint": "10.17.0",
 		"galley.md": "0.4.0",
 		"react": "19.3.1",
-		"tonnage": "0.5.2",
+		"tonnage": "0.5.3",
 		"tsdown": "0.23.10",
 		"typescript": "6.0.3"
 	},
