@@ -16,9 +16,9 @@ Package export sizes include complete runtime export surfaces.
 
 Sizes are exact minified and level-9 gzip JavaScript byte counts. Declarations, source maps, CSS, and other assets are excluded. Peer dependencies stay external, and shared modules are counted once per bundle.
 
-| Import             | Minified JS |     Gzip JS |
-| ------------------ | ----------: | ----------: |
-| `tsdoc.json`       | 3,719,153 B | 1,054,980 B |
-| `tsdoc.json/react` |     3,179 B |     1,129 B |
+| Import             | Minified JS |  Gzip JS |
+| ------------------ | ----------: | -------: |
+| `tsdoc.json`       |   141,916 B | 29,382 B |
+| `tsdoc.json/react` |     3,179 B |  1,129 B |
 
 Report maintained with [tonnage](https://github.com/jeremybanka/tonnage).
