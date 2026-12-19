@@ -52,7 +52,7 @@
 		"watch:types": "tsc --watch --noEmit"
 	},
 	"dependencies": {
-		"@ai-sdk/openai": "4.0.140",
+		"@ai-sdk/openai": "4.0.141",
 		"@atom.io/devtools": "0.4.0",
 		"@atom.io/react": "0.4.0",
 		"@atom.io/realtime": "0.2.2",
