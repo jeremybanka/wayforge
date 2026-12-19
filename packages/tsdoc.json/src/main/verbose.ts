@@ -2,7 +2,7 @@ import * as os from "node:os"
 import { styleText } from "node:util"
 
 import * as tsdoc from "@microsoft/tsdoc"
-import type TS from "typescript"
+import type TS from "@typescript/typescript6"
 
 import type { DiscoveredResource } from "./library"
 

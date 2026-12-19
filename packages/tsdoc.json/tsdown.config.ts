@@ -7,7 +7,7 @@ const config: UserConfig = defineConfig({
 		"react/index": `src/react/index.ts`,
 	},
 	deps: {
-		neverBundle: [`react`, `typescript`, `tsdoc.json`],
+		neverBundle: [`react`, `tsdoc.json`],
 	},
 	clean: true,
 	dts: { sourcemap: true },

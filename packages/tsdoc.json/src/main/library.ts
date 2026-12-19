@@ -4,7 +4,7 @@ import * as path from "node:path"
 import { styleText } from "node:util"
 
 import * as tsdoc from "@microsoft/tsdoc"
-import TS from "typescript"
+import TS from "@typescript/typescript6"
 
 import type { TSD } from "./namespace"
 
