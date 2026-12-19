@@ -1,5 +1,11 @@
 # tsdoc.json
 
+## 0.6.13
+
+### Patch Changes
+
+- 32d3cdf: Include the TypeScript 6 compiler API as a runtime dependency so `compileDocs` works in projects using TypeScript 7 or without a separate TypeScript installation.
+
 ## 0.6.12
 
 ### Patch Changes
