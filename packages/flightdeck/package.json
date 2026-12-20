@@ -42,7 +42,7 @@
 		"arktype": "3.0.11",
 		"atom.io": "0.54.22",
 		"comline": "workspace:*",
-		"cron": "5.0.0",
+		"cron": "5.0.1",
 		"safedeposit": "workspace:*"
 	},
 	"devDependencies": {

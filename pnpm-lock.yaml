@@ -337,8 +337,8 @@ importers:
         specifier: 0.54.22
         version: 0.54.22
       cron:
-        specifier: 5.0.0
-        version: 5.0.0
+        specifier: 5.0.1
+        version: 5.0.1
       drizzle-orm:
         specifier: 0.45.4
         version: 0.45.4(bun-types@1.5.0)(postgres@4.3.0)
@@ -504,8 +504,8 @@ importers:
         specifier: workspace:*
         version: link:../comline
       cron:
-        specifier: 5.0.0
-        version: 5.0.0
+        specifier: 5.0.1
+        version: 5.0.1
       safedeposit:
         specifier: workspace:*
         version: link:../safedeposit
@@ -4233,8 +4233,8 @@ packages:
     resolution: {integrity: sha512-tJtZBBHA6vjIAaF6EnIaq6laBBP9aq/Y3ouVJjEfoHbRBcHBAHYcMh/w8LDrk2PvIMMq8gmopa5D4V8RmbrxGw==}
     engines: {node: '>= 0.10'}
 
-  cron@5.0.0:
-    resolution: {integrity: sha512-Jpg6T2kOff2VbEWuK23gqYT443RSVJobWyk8yWyR4eVQqiYHA8X8EZjQWLqrM0qXFzs+Na2bgqdJmKlM3fnjAA==}
+  cron@5.0.1:
+    resolution: {integrity: sha512-egn1Nv5+iyg513+12gPIWUTBN2iuB22P2kBDIWWKui4fQseWUnqHTFvy2sndT5eXqtMgwmh9QHS/1jkojnlIwA==}
     engines: {node: '>=18.x'}
 
   cross-env@10.1.0:
@@ -9539,7 +9539,7 @@ snapshots:
       object-assign: 4.1.1
       vary: 1.1.2
 
-  cron@5.0.0:
+  cron@5.0.1:
     dependencies:
       '@types/luxon': 3.7.6
       luxon: 3.7.2
