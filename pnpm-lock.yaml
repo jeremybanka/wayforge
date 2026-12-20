@@ -341,7 +341,7 @@ importers:
         version: 5.0.0
       drizzle-orm:
         specifier: 0.45.4
-        version: 0.45.4(bun-types@1.4.5)(postgres@4.3.0)
+        version: 0.45.4(bun-types@1.5.0)(postgres@4.3.0)
       motion:
         specifier: 15.0.3
         version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -386,8 +386,8 @@ importers:
         specifier: 6.11.21
         version: 6.11.21(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/bun':
-        specifier: npm:bun-types@1.4.5
-        version: bun-types@1.4.5
+        specifier: npm:bun-types@1.5.0
+        version: bun-types@1.5.0
       '@types/cors':
         specifier: 2.8.19
         version: 2.8.19
@@ -447,8 +447,8 @@ importers:
         specifier: 0.1.0
         version: 0.1.0(breakage@0.10.3(supports-color@11.0.0)(zod@4.6.7))
       '@types/bun':
-        specifier: npm:bun-types@1.4.5
-        version: bun-types@1.4.5
+        specifier: npm:bun-types@1.5.0
+        version: bun-types@1.5.0
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -511,8 +511,8 @@ importers:
         version: link:../safedeposit
     devDependencies:
       '@types/bun':
-        specifier: npm:bun-types@1.4.5
-        version: bun-types@1.4.5
+        specifier: npm:bun-types@1.5.0
+        version: bun-types@1.5.0
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -703,8 +703,8 @@ importers:
         version: 6.0.2
     devDependencies:
       '@types/bun':
-        specifier: npm:bun-types@1.4.5
-        version: bun-types@1.4.5
+        specifier: npm:bun-types@1.5.0
+        version: bun-types@1.5.0
       '@types/react':
         specifier: 19.3.4
         version: 19.3.4
@@ -749,8 +749,8 @@ importers:
         version: link:../safedeposit
     devDependencies:
       '@types/bun':
-        specifier: npm:bun-types@1.4.5
-        version: bun-types@1.4.5
+        specifier: npm:bun-types@1.5.0
+        version: bun-types@1.5.0
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -4057,8 +4057,8 @@ packages:
   buffer@6.0.3:
     resolution: {integrity: sha512-FTiCpNxtwiZZHEZbcbTIcZjERVICn9yq/pDFkTl95/AxzD1naBctN7YO68riM/gLSDY7sdrMby8hofADYuuqOA==}
 
-  bun-types@1.4.5:
-    resolution: {integrity: sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg==}
+  bun-types@1.5.0:
+    resolution: {integrity: sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w==}
 
   bundle-name@4.1.1:
     resolution: {integrity: sha512-DdH81/zPLVS11EUgWq3tEu/xn+EzljlMYooDNdzWEnFha3R3NBMpMV1UqYIpjYHV/SgpFKMIX1Oh7o06SjM/oA==}
@@ -9328,7 +9328,7 @@ snapshots:
       base64-js: 1.5.1
       ieee754: 1.2.1
 
-  bun-types@1.4.5:
+  bun-types@1.5.0:
     dependencies:
       '@types/node': 26.6.12
       undici-types: 8.9.0
@@ -9667,9 +9667,9 @@ snapshots:
       esbuild: 0.25.12
       tsx: 4.22.1
 
-  drizzle-orm@0.45.4(bun-types@1.4.5)(postgres@4.3.0):
+  drizzle-orm@0.45.4(bun-types@1.5.0)(postgres@4.3.0):
     optionalDependencies:
-      bun-types: 1.4.5
+      bun-types: 1.5.0
       postgres: 4.3.0
 
   dunder-proto@1.0.1:
