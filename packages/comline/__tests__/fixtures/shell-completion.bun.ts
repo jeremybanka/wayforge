@@ -1,5 +1,4 @@
 import { existsSync, mkdirSync, statSync } from "node:fs"
-import { stripVTControlCharacters } from "node:util"
 
 import { file, sleep, spawn, write } from "bun"
 
@@ -15,7 +14,6 @@ if (!shell || !setup || !output || line === undefined) {
 const readyFile = `${output}.ready`
 const nushell = [`nu`, `nu-carapace`, `nu-cobra`].includes(shell)
 let init: string = `source '${setup}'; touch '${readyFile}'\n`
-if (nushell) init = `$env.config.shell_integration.osc133 = true; ${init}`
 const environment: NodeJS.ProcessEnv = {
 	...process.env,
 	TERM: `xterm-256color`,
@@ -105,13 +103,11 @@ async function waitFor(predicate: () => boolean, phase: string): Promise<void> {
 	}
 }
 
-function nuCursorPrefix(): string | undefined {
-	// Reedline marks the input with OSC 133;B and saves the cursor after painting
-	// the text before it. Ignore colors and incomplete redraws. This also observes
-	// completion in an earlier word without including the text after the cursor.
-	const redraws = transcript.matchAll(/\x1b\]133;B\x1b\\([\s\S]*?)\x1b7/g)
-	const prefix = [...redraws].at(-1)?.[1]
-	return prefix === undefined ? undefined : stripVTControlCharacters(prefix)
+function nuCursorColumn(): number {
+	// Reedline can repaint just the changed text. It positions the cursor before
+	// showing it, even on incremental redraws. Ignore intermediate prompt moves.
+	const positions = transcript.matchAll(/\x1b\[(\d+)G\x1b\[\?25h/g)
+	return Number([...positions].at(-1)?.[1] ?? 0)
 }
 
 try {
@@ -123,24 +119,22 @@ try {
 	if (shell === `bash`)
 		await waitFor(() => transcript.includes(`\x1b[?2004h`), `Bash line editor`)
 	if (nushell) {
-		await waitFor(() => nuCursorPrefix() === ``, `Nushell line editor`)
+		await waitFor(() => nuCursorColumn() > 0, `Nushell line editor`)
 		// Nu completes in the background. Observe each insertion before sending
 		// subsequent input: a repaint of the unchanged line is not completion.
 		// These cases require every Tab to insert text. Keep cursor keys separate
 		// so their repaint cannot be mistaken for the following Tab's result.
 		const keys = line.match(/\x1b\[[0-?]*[ -/]*[@-~]|\t|[^\t\x1b]+/g) ?? []
 		for (const key of keys) {
-			const before = nuCursorPrefix()
+			const before = nuCursorColumn()
 			terminal.write(key)
 			await waitFor(
 				() => {
-					const after = nuCursorPrefix()
-					return (
-						after !== undefined &&
-						(key === `\t` || key.startsWith(`\x1b`)
-							? after !== before
-							: after === `${before}${key}`)
-					)
+					const after = nuCursorColumn()
+					// The fixture types single-column characters on one terminal row.
+					return key === `\t` || key.startsWith(`\x1b`)
+						? after !== before
+						: after === before + key.length
 				},
 				key === `\t` ? `Nushell completion insertion` : `Nushell input`,
 			)
