@@ -57,7 +57,7 @@
 		"@typescript-eslint/utils": "8.76.0",
 		"correctly": "0.3.3",
 		"cross-env": "10.1.0",
-		"dprint": "0.67.1",
+		"dprint": "0.67.2",
 		"dprint-plugin-malva": "0.16.2",
 		"dprint-plugin-markup": "0.28.0",
 		"dprint-plugin-yaml": "0.6.0",
