@@ -214,8 +214,8 @@ importers:
         specifier: 0.31.1
         version: 0.31.1
       '@dprint/oxc':
-        specifier: 0.56.0
-        version: 0.56.0
+        specifier: 0.57.0
+        version: 0.57.0
       '@dprint/toml':
         specifier: 0.11.3
         version: 0.11.3
@@ -1228,8 +1228,8 @@ packages:
   '@dprint/markdown@0.31.1':
     resolution: {integrity: sha512-jaQTbt27O6OOnlf3q7aHF8syfmyzFwdwFB0Etch/WK7JlUn9lWGyxKwUgsJa0xiYeDF3qtGOjgB1du+m0PLGuA==}
 
-  '@dprint/oxc@0.56.0':
-    resolution: {integrity: sha512-yU5cakCUKlH6M5i1dSv4hFSbS6A5etT6rosg62suXcVMSIIsfi09AnI1RLJVEPKeSvof09GmM5xME0Tj6xLoSQ==}
+  '@dprint/oxc@0.57.0':
+    resolution: {integrity: sha512-RE74V4fmfJ47/rwYTKO1LzFUTpXByrMdEg26U53xGHpK3sBLmSYO9Ym31pMbU1/Ch6f9xsY4ZwGMzJuc24kmjQ==}
 
   '@dprint/toml@0.11.3':
     resolution: {integrity: sha512-1K8lSK2UzsI5O6zPdq2/6zbN4LA4ghrnZ10/1c6mFdT5DYOT9YLrx41nC0OQlUxTVgw+rsHyqg5M8RBeBy1GmQ==}
@@ -7307,7 +7307,7 @@ snapshots:
 
   '@dprint/markdown@0.31.1': {}
 
-  '@dprint/oxc@0.56.0': {}
+  '@dprint/oxc@0.57.0': {}
 
   '@dprint/toml@0.11.3': {}
 
