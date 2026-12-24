@@ -361,8 +361,8 @@ importers:
         specifier: 6.11.21
         version: 6.11.21(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       resend:
-        specifier: 6.51.0
-        version: 6.51.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: 6.51.2
+        version: 6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       socket.io:
         specifier: 4.8.4
         version: 4.8.4(supports-color@11.0.0)
@@ -6026,8 +6026,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  resend@6.51.0:
-    resolution: {integrity: sha512-ImQWhf6WUEDeegxLZfJX0whgJWA2E9H27rXpb9OFXqMi6hjXec4YD84/qDsgmCk98deEvNKFT3xH91w2LmbRnw==}
+  resend@6.51.2:
+    resolution: {integrity: sha512-SG+QU7OrPSetQ+4IdL37cfn9wKC9XZeZvudV7cAcBopzZEvG1d/1lOigvcTyPuRROY4o7fqrXssi778D1+eu/w==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -11781,7 +11781,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  resend@6.51.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+  resend@6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
