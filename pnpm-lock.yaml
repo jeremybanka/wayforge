@@ -328,8 +328,8 @@ importers:
         specifier: 11.37.2
         version: 11.37.2(@types/ws@8.18.1)(next@16.5.0(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.1.2)
       ai:
-        specifier: 7.1.19
-        version: 7.1.19(zod@4.6.7)
+        specifier: 7.1.20
+        version: 7.1.20(zod@4.6.7)
       arktype:
         specifier: 3.0.11
         version: 3.0.11
@@ -3974,8 +3974,8 @@ packages:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
 
-  ai@7.1.19:
-    resolution: {integrity: sha512-Kf3A6asNvONA3TAe8T7kEXxI23F0BiCsR7a1IMFVmGs/1aluSmAR1HbIRNo5FLceqS7LBAqo2Y8KEp7ht11O0g==}
+  ai@7.1.20:
+    resolution: {integrity: sha512-G9WB3ySgM3Bz+0YsHcupuokODZAZucSgMZFXwa7GV8MjxD0njAM6lTabQ7n1K8YMpzTmvNUJtJ1Jgw0T6yIZsg==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -9265,7 +9265,7 @@ snapshots:
 
   agent-base@7.1.4: {}
 
-  ai@7.1.19(zod@4.6.7):
+  ai@7.1.20(zod@4.6.7):
     dependencies:
       '@ai-sdk/gateway': 4.0.180(zod@4.6.7)
       '@ai-sdk/provider': 4.0.43
