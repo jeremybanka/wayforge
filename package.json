@@ -72,7 +72,7 @@
 		"oxlint": "1.100.0",
 		"oxlint-tsgolint": "7.1.2000",
 		"pin-dependencies-checker": "2.7.1",
-		"turbo": "2.11.18",
+		"turbo": "2.11.19",
 		"typescript": "npm:@typescript/typescript6@6.0.2",
 		"varmint": "workspace:*",
 		"vitest": "5.1.2"
